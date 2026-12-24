@@ -1,0 +1,4 @@
+certified on [0,5]: 339 intervals, smallest interval bound 3.000001159
+lower bound for tau>=0: s*pi/2 > 3.36150
+lower bound for y>=5: 5.3040
+floating point minimum 3.0005810 at y=0.4302

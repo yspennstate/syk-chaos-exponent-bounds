@@ -1,0 +1,114 @@
+\clearpage
+\newcommand{\nrow}[4]{#1 & #2 & \hyperref[#3]{\mbox{\S\ref*{#3}}} & \hyperref[#4]{\mbox{p.~\pageref*{#4}}}\\}
+\section*{Table of notation}
+{\small\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.19\textwidth}>{\raggedright\arraybackslash}p{0.56\textwidth}>{\raggedright\arraybackslash}p{0.09\textwidth}>{\raggedright\arraybackslash}p{0.10\textwidth}@{}}
+\hline Symbol & Meaning & Section & Definition\\ \hline\endfirsthead
+\hline Symbol & Meaning & Section & Definition\\ \hline\endhead
+\hline\endfoot
+\multicolumn{4}{@{}l}{\emph{The model}}\\ \hline
+\nrow{$q$}{even number of fermions in each interaction term, $q\ge4$}{sec:model}{nt:q}
+\nrow{$m$}{the odd number $q-1$}{sec:model}{nt:m}
+\nrow{$a$}{the exponent $2/q$}{sec:intro}{nt:a}
+\nrow{$N$}{number of Majorana operators}{sec:model}{nt:N}
+\nrow{$\chi_i$}{Majorana operators}{sec:model}{nt:chi}
+\nrow{$H$, $J_{j_1\dots j_q}$}{Hamiltonian and its Gaussian couplings}{sec:model}{nt:H}
+\nrow{$\beta$}{inverse temperature}{sec:model}{nt:beta}
+\nrow{$\mathbb E$, $\operatorname{tr}$, $\langle\cdot\rangle_\beta$}{expectation over the couplings, trace, and annealed thermal average}{sec:model}{nt:ang}
+\nrow{$G$}{large-$N$ Euclidean two-point function}{sec:model}{nt:G}
+\nrow{$\mu$, $\mu_\beta$}{spectral probability measure of $G$, with detailed balance}{sec:model}{nt:mu}
+\nrow{$\rho$, $\rho_\beta$}{symmetrised measure $\tfrac12(\mu(dx)+\mu(-dx))$}{sec:model}{nt:rho}
+\nrow{$\nu$}{the $m$-fold convolution $\mu^{*m}$}{sec:model}{nt:nu}
+\nrow{$R_\eta(v)$}{the integral of $v/(v^2+x^2)$ against $\eta$}{sec:model}{nt:R}
+\nrow{$S(v)$}{$2^{2-q}R_\nu(v)$, the self-energy at $iv$}{sec:model}{nt:S}
+\nrow{$\Sigma$}{large-$N$ self-energy, $\Sigma(\tau)=G(\tau)^{q-1}$}{sec:model}{nt:S}
+\nrow{$v_n$}{Matsubara frequencies $(2n+1)\pi/\beta$}{sec:model}{nt:v}
+\nrow{$I_r(x)$}{the window $[x-r,x+r]$}{sec:intro}{nt:I}
+\hline \multicolumn{4}{@{}l}{\emph{Real time and the ladder}}\\ \hline
+\nrow{$\Phi(t)$}{average anticommutator, the cosine transform of $\rho$}{sec:model}{nt:Phi}
+\nrow{$G^R(z)$}{retarded function, the resolvent of $\rho$}{sec:model}{nt:GR}
+\nrow{$z$}{complex frequency in the upper half plane}{sec:model}{nt:GR}
+\nrow{$\Sigma^R(z)$}{retarded self-energy}{sec:model}{nt:SigR}
+\nrow{$\rho_\Sigma$}{spectral measure of $\Sigma^R$}{sec:model}{nt:rhoS}
+\nrow{$G_{\mathrm r}(t)$}{$1_{t>0}\Phi(t)$}{sec:model}{nt:Gr}
+\nrow{$G_{\mathrm{lr}}(t)$}{two-point function $G(\beta/2+it)$ across the thermal circle}{sec:model}{nt:Glr}
+\nrow{$K(t_1,t_2;t_3,t_4)$, $t_{ij}$}{retarded ladder kernel, and $t_i-t_j$}{sec:model}{nt:Kker}
+\nrow{$V(t)$}{$G_{\mathrm{lr}}(t)^{q-2}$}{sec:model}{nt:V}
+\nrow{$\mathcal F$}{unitary Fourier transform on $L^2(\mathbb R)$}{sec:model}{nt:F}
+\nrow{$\mathcal T$}{the operator $\mathcal F V\mathcal F^{-1}$}{sec:model}{nt:T}
+\nrow{$A_\lambda(\omega)$}{$|G^R(\omega+i\lambda/2)|$}{sec:model}{nt:A}
+\nrow{$K_\lambda$}{symmetrised ladder operator $(q-1)A_\lambda\mathcal TA_\lambda$}{sec:model}{nt:K}
+\nrow{$\lambda_L(\beta)$}{chaos exponent: the largest $\lambda$ with $\|K_\lambda\|\ge1$}{sec:model}{nt:lamL}
+\nrow{$D$}{multiplier of the ladder at a complex exponent $\lambda=2y+2i\kappa$}{sec:model}{nt:D}
+\nrow{$F$, $f$}{eigenfunction $F=e^{\lambda(t_1+t_2)/2}f(t_{12})$ of the kernel $K$}{sec:model}{nt:Kker}
+\nrow{$\mathcal M$, $\hat\phi$}{Fourier multiplier $\hat\phi(\omega)\hat\phi(-\omega)$ built from $\Phi$}{sec:model}{nt:mult}
+\nrow{$B$, $\mathrm{spr}$}{ladder at a complex exponent, and spectral radius}{sec:model}{nt:spr}
+\hline \multicolumn{4}{@{}l}{\emph{Regularity and upper bounds}}\\ \hline
+\nrow{$h_0$}{the height $\pi/2\beta$}{sec:half}{nt:h0}
+\nrow{$\xi$}{the $(q-2)$-fold convolution $\mu^{*(q-2)}$}{sec:window}{nt:xi}
+\nrow{$P_y$}{Poisson kernel of height $y$}{sec:window}{nt:Py}
+\nrow{$M(y)$}{smallest ratio of $P_y*\xi$ to $P_y$}{sec:window}{nt:M}
+\nrow{$p$, $\varsigma$}{$-\Im G^R(z)$ and $-\Im\Sigma^R(z)$}{sec:window}{nt:vs}
+\nrow{$\Lambda(r)$}{the integral of $e^{-x/r}$ against $\mu$}{sec:half}{nt:Lam}
+\nrow{$L$}{constant in the lower bound for the mass near zero energy}{sec:half}{nt:L}
+\nrow{$c_0$}{$2L(q-2)$, the narrowest window covered is $c_0/\beta$}{sec:window}{nt:c0}
+\nrow{$\rho_*$}{a weak limit of $\rho_\beta$ as $\beta\to\infty$}{sec:window}{nt:rhostar}
+\nrow{$Q(u)$}{the kernel $T/(1+T^2u^2)$, $T$ a time}{sec:window}{nt:Q}
+\nrow{$Z$}{$(2G(\beta/2))^{q-2}$}{sec:upper}{nt:Z}
+\nrow{$\theta$}{the exponent $2-4/q$}{sec:intro}{nt:theta0}
+\hline \multicolumn{4}{@{}l}{\emph{The conformal limit}}\\ \hline
+\nrow{$b$, $c(u)$}{constant and profile of the conformal two-point function}{sec:intro}{nt:conf}
+\nrow{$k(s)$}{conformal eigenvalue of the ladder at $\lambda=2\pi s/\beta$}{sec:intro}{nt:conf}
+\nrow{$\rho_0$}{zero-temperature spectral measure on $[0,\infty)$}{sec:conf}{nt:rho0}
+\nrow{$S_0(v)$}{zero-temperature self-energy}{sec:conf}{nt:S0}
+\nrow{$g(t)$}{zero-temperature two-point function}{sec:conf}{nt:g}
+\nrow{$\omega_n$}{the numbers $(2n+1)\pi$}{sec:conf}{nt:om}
+\nrow{$f_n$}{sine coefficient of a function $f$ on $(0,1)$ at frequency $\omega_n$}{sec:conf}{nt:fn}
+\nrow{$\delta$}{the small parameter $\beta^{-a}$}{sec:conf}{nt:delta}
+\nrow{$Y(u)$}{rescaled two-point function $\beta^aG(\beta u)$}{sec:conf}{nt:Y}
+\nrow{$h$, $\ell$, $k_1$, $k_m$}{$\beta^ag(\beta u)$, $bu^{-a}$, and the differences $h-\ell$, $h^m-\ell^m$}{sec:conf}{nt:hl}
+\nrow{$\mathcal P$}{symmetrisation of a function on $(0,\infty)$ into one on $(0,1)$}{sec:conf}{nt:Pe}
+\nrow{$X$, $\widetilde\Sigma$}{approximate two-point function and self-energy}{sec:conf}{nt:X}
+\nrow{$r_n$, $d_0$}{coefficients $d_0\omega_n^{a-1}$ of $bu^{-a}$}{sec:conf}{nt:d0}
+\nrow{$\gamma_n$}{ratio $c_n/r_n$}{sec:conf}{nt:gam}
+\nrow{$\alpha_n$}{ratio of the zero-temperature coefficient to $r_n$}{sec:conf}{nt:alpha}
+\nrow{$x_n$}{the product $X_n(\delta\omega_n+\widetilde\Sigma_n)$}{sec:conf}{nt:xn}
+\nrow{$E$}{defect $X^m-\widetilde\Sigma$}{sec:conf}{nt:E}
+\nrow{$c_*$, $e_1$}{the differences $c-\ell$ and $\mathcal Pk_1-k_1$}{sec:conf}{nt:cstar}
+\nrow{$e_2$}{the difference $\mathcal Pk_m-k_m$}{sec:conf}{nt:e2}
+\nrow{$\varepsilon_n$}{residual of the equation at $X$}{sec:conf}{nt:eps}
+\nrow{$d$}{the difference $X-Y$}{sec:conf}{nt:d}
+\hline \multicolumn{4}{@{}l}{\emph{The limiting ladder and the explicit constant}}\\ \hline
+\nrow{$\sigma_\beta$}{rescaled spectral measure}{sec:ladder}{nt:sig}
+\nrow{$\sigma_0$}{its limit, with Laplace transform $2c(u)$}{sec:ladder}{nt:sig0}
+\nrow{$V_\beta$, $V_0$}{rescaled rung function and its limit}{sec:ladder}{nt:Vbeta}
+\nrow{$a_\beta(x)$}{rescaled modulus of the retarded function}{sec:ladder}{nt:abeta}
+\nrow{$a_0(x)$}{limit of $a_\beta$}{sec:ladder}{nt:a0}
+\nrow{$K_0$}{limiting ladder operator}{sec:ladder}{nt:K0}
+\nrow{$\Phi_0$}{conformal retarded function}{sec:ladder}{nt:Phi0}
+\nrow{$p$, $C_1$, $\varkappa$}{argument and constant in the formula for $a_0$, and an exponent}{sec:ladder}{nt:pC}
+\nrow{$f$, $\varphi$}{the function $(\cosh\pi\tau)^{-(a+s)}$ and the eigenfunction of $K_0$}{sec:ladder}{nt:phi}
+\nrow{$\nu_\theta(x)$}{measure with Laplace transform $(\sin\pi u)^{-\theta}$}{sec:intro}{nt:nu0}
+\nrow{$N_q(s)$}{limit of $\beta^\theta M(\pi s/\beta)$ up to the constant $Z_0$}{sec:intro}{nt:nu0}
+\nrow{$s^*_q$}{the value of $s$ where $N_q$ passes $q-1$}{sec:intro}{nt:sstar}
+\nrow{$\xi_\beta$}{rescaled measure $\xi$}{sec:const}{nt:xib}
+\nrow{$Z_0$}{the constant $(2b\pi^a)^{q-2}$}{sec:const}{nt:Z0}
+\nrow{$\psi$}{digamma function}{sec:const}{nt:psi}
+\nrow{$x_0$}{the number $(1+s)/2$ at $s=2.14$}{sec:const}{nt:x0}
+\hline \multicolumn{4}{@{}l}{\emph{Variables and constants}}\\ \hline
+\nrow{$r$}{half-width of a window}{sec:intro}{nt:I}
+\nrow{$C$, $c$, $C'$, $c_1$, $c_2$, $C_q$, $\beta_q$}{positive constants depending only on $q$}{sec:intro}{nt:Cq}
+\nrow{$s$}{the exponent in conformal units, $\lambda\beta/2\pi$}{sec:intro}{nt:conf}
+\nrow{$u$}{Euclidean time in units of $\beta$, $0<u<1$}{sec:intro}{nt:conf}
+\nrow{$\tau$}{Euclidean time, $0<\tau<\beta$}{sec:model}{nt:G}
+\nrow{$v$}{imaginary part of the frequency $iv$}{sec:model}{nt:R}
+\nrow{$t$}{real time}{sec:model}{nt:Phi}
+\nrow{$\omega$}{real frequency}{sec:model}{nt:A}
+\nrow{$\lambda$}{exponent in the ladder}{sec:model}{nt:K}
+\nrow{$y$, $\kappa$}{the parts of a complex exponent, $\lambda=2y+2i\kappa$}{sec:model}{nt:D}
+\nrow{$y$}{height above the real axis}{sec:window}{nt:Py}
+\nrow{$T$}{length of the time interval}{sec:window}{nt:Q}
+\nrow{$x$, $\tau$}{frequency and time in units of $1/\beta$ and $\beta$}{sec:ladder}{nt:Vbeta}
+\nrow{$f_s(\tau)$}{the function whose infimum is $N_4(s)$}{sec:const}{nt:fs}
+\nrow{$I(y)$}{the series $\sum_{n\ge0}y/((x_0+n)^2+y^2)$}{sec:const}{nt:Iy}
+\end{longtable}}
