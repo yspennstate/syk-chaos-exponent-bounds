@@ -1,0 +1,607 @@
+{
+  "labels": {
+    "nt:D": [
+      "2.1",
+      "5",
+      "section*.17"
+    ],
+    "nt:E": [
+      "6.2",
+      "9",
+      "section*.43"
+    ],
+    "nt:Gr": [
+      "2.3",
+      "4",
+      "section*.14"
+    ],
+    "nt:I-one": [
+      "4",
+      "7",
+      "section*.29"
+    ],
+    "nt:Lam": [
+      "3",
+      "6",
+      "section*.22"
+    ],
+    "nt:M": [
+      "4.1",
+      "6",
+      "section*.25"
+    ],
+    "nt:Q": [
+      "4",
+      "7",
+      "section*.30"
+    ],
+    "nt:Vbeta": [
+      "7",
+      "10",
+      "section*.48"
+    ],
+    "nt:Z": [
+      "5.1",
+      "7",
+      "section*.31"
+    ],
+    "nt:a0": [
+      "7",
+      "11",
+      "section*.49"
+    ],
+    "nt:alpha": [
+      "6.1",
+      "9",
+      "section*.41"
+    ],
+    "nt:approx-X": [
+      "6",
+      "8",
+      "section*.39"
+    ],
+    "nt:c0": [
+      "4",
+      "6",
+      "section*.27"
+    ],
+    "nt:conf": [
+      "1",
+      "2",
+      "section*.5"
+    ],
+    "nt:conf-53": [
+      "2",
+      "2",
+      "section*.6"
+    ],
+    "nt:conf-bc": [
+      "1",
+      "2",
+      "section*.4"
+    ],
+    "nt:const-c1": [
+      "3.4",
+      "6",
+      "section*.21"
+    ],
+    "nt:const-c2": [
+      "3",
+      "6",
+      "section*.23"
+    ],
+    "nt:const-q": [
+      "1.2",
+      "2",
+      "section*.3"
+    ],
+    "nt:cstar": [
+      "6",
+      "9",
+      "section*.44"
+    ],
+    "nt:d0": [
+      "6",
+      "9",
+      "section*.42"
+    ],
+    "nt:delta-Y": [
+      "6",
+      "8",
+      "section*.35"
+    ],
+    "nt:eps": [
+      "6",
+      "9",
+      "section*.45"
+    ],
+    "nt:fourier": [
+      "2.3",
+      "4",
+      "section*.15"
+    ],
+    "nt:h0": [
+      "3",
+      "5",
+      "section*.19"
+    ],
+    "nt:hl": [
+      "6",
+      "8",
+      "section*.37"
+    ],
+    "nt:intro-mu": [
+      "1",
+      "2",
+      "section*.2"
+    ],
+    "nt:ladder-op": [
+      "2.3",
+      "4",
+      "section*.16"
+    ],
+    "nt:nu0": [
+      "1.4",
+      "2",
+      "section*.8"
+    ],
+    "nt:om": [
+      "6",
+      "8",
+      "section*.34"
+    ],
+    "nt:pmass": [
+      "3",
+      "5",
+      "section*.20"
+    ],
+    "nt:psi": [
+      "8",
+      "12",
+      "section*.51"
+    ],
+    "nt:q": [
+      "2.1",
+      "3",
+      "section*.10"
+    ],
+    "nt:real-rho": [
+      "2.2",
+      "4",
+      "section*.13"
+    ],
+    "nt:res-eta": [
+      "2.1",
+      "4",
+      "section*.11"
+    ],
+    "nt:rho0": [
+      "6",
+      "8",
+      "section*.32"
+    ],
+    "nt:rhostar": [
+      "4.2",
+      "7",
+      "section*.28"
+    ],
+    "nt:scaled": [
+      "7",
+      "10",
+      "section*.47"
+    ],
+    "nt:sig": [
+      "7",
+      "10",
+      "section*.46"
+    ],
+    "nt:sine-c": [
+      "6",
+      "9",
+      "section*.40"
+    ],
+    "nt:spr": [
+      "2.3",
+      "5",
+      "section*.18"
+    ],
+    "nt:sym-P": [
+      "6",
+      "8",
+      "section*.38"
+    ],
+    "nt:theta0": [
+      "1",
+      "2",
+      "section*.7"
+    ],
+    "nt:v": [
+      "2.1",
+      "4",
+      "section*.12"
+    ],
+    "nt:vs": [
+      "4",
+      "6",
+      "section*.26"
+    ],
+    "nt:xi": [
+      "4",
+      "6",
+      "section*.24"
+    ],
+    "nt:xib": [
+      "8",
+      "11",
+      "section*.50"
+    ],
+    "sec:conf": [
+      "6",
+      "8",
+      "section.6"
+    ],
+    "sec:const": [
+      "8",
+      "11",
+      "section.8"
+    ],
+    "sec:half": [
+      "3",
+      "5",
+      "section.3"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:ladder": [
+      "7",
+      "10",
+      "section.7"
+    ],
+    "sec:model": [
+      "2",
+      "3",
+      "section.2"
+    ],
+    "sec:upper": [
+      "5",
+      "7",
+      "section.5"
+    ],
+    "sec:window": [
+      "4",
+      "6",
+      "section.4"
+    ]
+  },
+  "pdf": "218978b51db786088e73f6f6630950871de4dd915ed3d004a0ab3f010b69fce0",
+  "review": {
+    "items": {
+      "66:\\chi_1@sec:model": {
+        "reason": "one of the Majorana operators of that row",
+        "row": 5
+      },
+      "70:A": {
+        "reason": "one of the two functions of that row",
+        "row": 38
+      },
+      "70:A_{2y}": {
+        "reason": "the function of that row at lambda equal to 2y",
+        "row": 29
+      },
+      "70:I_v": {
+        "reason": "the interval of that row at particular values of radius and centre",
+        "row": 17
+      },
+      "70:I_y": {
+        "reason": "the interval of that row at particular values of radius and centre",
+        "row": 17
+      },
+      "70:I_{1/2}": {
+        "reason": "the interval of that row at particular values of radius and centre",
+        "row": 17
+      },
+      "70:I_{Lv}": {
+        "reason": "the interval of that row at particular values of radius and centre",
+        "row": 17
+      },
+      "70:K_{2\\pis/\\beta}": {
+        "reason": "the operator of that row at a particular value of lambda",
+        "row": 30
+      },
+      "70:K_{\\lambda_L}": {
+        "reason": "the operator of that row at a particular value of lambda",
+        "row": 30
+      },
+      "70:L^2": {
+        "reason": "standard notation: the real line, real and imaginary parts, complex conjugation, the space of square integrable functions, order symbols",
+        "row": 0
+      },
+      "70:L^{a-2}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:N_4": {
+        "reason": "the function of that row at q equal to 4",
+        "row": 87
+      },
+      "70:O": {
+        "reason": "standard notation: the real line, real and imaginary parts, complex conjugation, the space of square integrable functions, order symbols",
+        "row": 0
+      },
+      "70:P_{y'-y}": {
+        "reason": "the Poisson kernel of the row for P_y at the difference of two heights",
+        "row": 0
+      },
+      "70:R_\\mu": {
+        "reason": "the transform of that row for a particular measure",
+        "row": 13
+      },
+      "70:R_{\\rho_0}": {
+        "reason": "the transform of that row for a particular measure",
+        "row": 13
+      },
+      "70:X^m": {
+        "reason": "a sine coefficient or a power of the function of that row",
+        "row": 64
+      },
+      "70:X_n": {
+        "reason": "a sine coefficient or a power of the function of that row",
+        "row": 64
+      },
+      "70:Y^m": {
+        "reason": "a sine coefficient or a power of the function of that row",
+        "row": 61
+      },
+      "70:Y_n": {
+        "reason": "a sine coefficient or a power of the function of that row",
+        "row": 61
+      },
+      "70:\\F^{-1}": {
+        "reason": "the inverse of the Fourier transform of that row",
+        "row": 27
+      },
+      "70:\\Gamma": {
+        "reason": "standard constant or function (pi, its powers, the Gamma function, the imaginary unit and its powers, the base of the exponential)",
+        "row": 0
+      },
+      "70:\\Im": {
+        "reason": "standard notation: the real line, real and imaginary parts, complex conjugation, the space of square integrable functions, order symbols",
+        "row": 0
+      },
+      "70:\\Phi^2": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:\\R": {
+        "reason": "standard notation: the real line, real and imaginary parts, complex conjugation, the space of square integrable functions, order symbols",
+        "row": 0
+      },
+      "70:\\Re": {
+        "reason": "standard notation: the real line, real and imaginary parts, complex conjugation, the space of square integrable functions, order symbols",
+        "row": 0
+      },
+      "70:\\T^{1/2}": {
+        "reason": "the positive square root of the operator of that row",
+        "row": 28
+      },
+      "70:\\barz": {
+        "reason": "standard notation: the real line, real and imaginary parts, complex conjugation, the space of square integrable functions, order symbols",
+        "row": 0
+      },
+      "70:\\beta^\\theta": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:\\beta^a": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:\\beta^{1-a}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:\\beta^{a-1}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:\\eta": {
+        "reason": "the finite positive measure named in that row",
+        "row": 13
+      },
+      "70:\\mu": {
+        "reason": "the measure of that row with beta fixed, as its meaning says",
+        "row": 10
+      },
+      "70:\\mu^{*m}": {
+        "reason": "the convolution power which defines the measure of that row",
+        "row": 12
+      },
+      "70:\\omega_n^{a-1}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:\\pi": {
+        "reason": "standard constant or function (pi, its powers, the Gamma function, the imaginary unit and its powers, the base of the exponential)",
+        "row": 0
+      },
+      "70:\\pi^2": {
+        "reason": "standard constant or function (pi, its powers, the Gamma function, the imaginary unit and its powers, the base of the exponential)",
+        "row": 0
+      },
+      "70:\\pi^a": {
+        "reason": "standard constant or function (pi, its powers, the Gamma function, the imaginary unit and its powers, the base of the exponential)",
+        "row": 0
+      },
+      "70:a_0^2": {
+        "reason": "the square of the value of that function",
+        "row": 80
+      },
+      "70:b^q": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:e": {
+        "reason": "standard constant or function (pi, its powers, the Gamma function, the imaginary unit and its powers, the base of the exponential)",
+        "row": 0
+      },
+      "70:e^{-\\betaH}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{-\\betaux}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{-j}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{-ux}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{-uy}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{-x/r}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{-x}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:g'": {
+        "reason": "the derivative of the function of that row",
+        "row": 57
+      },
+      "70:h^m": {
+        "reason": "a power of the function of that row",
+        "row": 37
+      },
+      "70:i": {
+        "reason": "standard constant or function (pi, its powers, the Gamma function, the imaginary unit and its powers, the base of the exponential)",
+        "row": 0
+      },
+      "70:i^{q/2}": {
+        "reason": "standard constant or function (pi, its powers, the Gamma function, the imaginary unit and its powers, the base of the exponential)",
+        "row": 0
+      },
+      "70:j": {
+        "reason": "bound variable of a sum, integral or interval, introduced where it is used",
+        "row": 0
+      },
+      "70:j^2": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:o": {
+        "reason": "standard notation: the real line, real and imaginary parts, complex conjugation, the space of square integrable functions, order symbols",
+        "row": 0
+      },
+      "70:p^m": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:r'": {
+        "reason": "bound variable of a sum, integral or interval, introduced where it is used",
+        "row": 0
+      },
+      "70:r^a": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:r^{2/q}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:s^2": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:t^2": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:t^{-1-a}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:t^{-a}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:t_j": {
+        "reason": "a time variable of the kernel, covered by the row for the differences",
+        "row": 25
+      },
+      "70:u^2": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:u^{-a}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:u^{2a-1}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:v^2": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:v^a": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:v^{1-a}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:v^{a-1}": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:v_n^a": {
+        "reason": "a power of the frequency of that row",
+        "row": 16
+      },
+      "70:w": {
+        "reason": "bound variable of a sum, integral or interval, introduced where it is used",
+        "row": 0
+      },
+      "70:x'": {
+        "reason": "bound variable of a sum, integral or interval, introduced where it is used",
+        "row": 0
+      },
+      "70:x^2": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:y'": {
+        "reason": "bound variable of a sum, integral or interval, introduced where it is used",
+        "row": 0
+      },
+      "70:y^2": {
+        "reason": "a power of quantities which have their own rows",
+        "row": 0
+      },
+      "70:y_1": {
+        "reason": "bound variable of a sum, integral or interval, introduced where it is used",
+        "row": 0
+      },
+      "70:y_2": {
+        "reason": "bound variable of a sum, integral or interval, introduced where it is used",
+        "row": 0
+      }
+    },
+    "source": "a3f0ee15b45c0e755042dac35c7173da0f3ea1c671c9e69ebaf1d2ecdfeb6619"
+  },
+  "source": "a3f0ee15b45c0e755042dac35c7173da0f3ea1c671c9e69ebaf1d2ecdfeb6619",
+  "version": "1.0"
+}

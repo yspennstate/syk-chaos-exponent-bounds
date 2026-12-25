@@ -17,7 +17,6 @@
 \def\section{\@startsection{section}{1}\z@{.7\linespacing\@plus\linespacing}{.5\linespacing}{\normalfont\large\bfseries\centering}}
 \makeatother
 
-\newcommand{\nt}[1]{\phantomsection\label{nt:#1}}
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\Pe}{\mathcal{P}}
 \newcommand{\T}{\mathcal{T}}
@@ -45,10 +44,11 @@ The chaos exponent $\lambda_L$ of the large-$N$ Sachdev--Ye--Kitaev model is rea
 
 The Sachdev--Ye--Kitaev (SYK) model \cite{SachdevYe,Kitaev} is a system of $N$ Majorana fermions with a random interaction among $q$ of them at a time. Its large-$N$ two-point function solves a closed nonlinear equation, and at low temperature the solution is approximately conformally invariant. Maldacena, Shenker and Stanford \cite{MSS} conjectured that in a thermal quantum system at inverse temperature $\beta$ the growth rate of out-of-time-order correlators is at most $2\pi/\beta$, and argued for this bound. Kitaev \cite{Kitaev} and Maldacena and Stanford \cite{MS} showed that the SYK model reaches it: inserting the conformal solution into the retarded ladder kernel gives $\lambda_L=2\pi/\beta$, and for $q=4$ the first correction is $\lambda_L=(2\pi/\beta)(1-6.05/\beta+\dots)$ \cite[Sec.~3.6]{MS}, found by perturbation theory about the conformal solution and by numerics. These are computations of theoretical physics. The conformal four-point function was also analysed by Polchinski and Rosenhaus \cite{PR}.
 
-The mathematical literature on the model deals mostly with the Hamiltonian itself. He \cite{He} proved that the large-$N$ free energy at every temperature, and the limit of the spectral edge, are given by the solution of the Schwinger--Dyson equation. Li, Tan and Yao \cite{LTY} give another derivation of both, describe the zero-temperature solution at long times and find the next terms of the pressure at low temperature. The expected operator norm when the interaction order grows with $N$ is determined by Basu, Kothari and Midha \cite{BKM}, and Benigni and Cipolloni \cite{BC} prove a local law and eigenvector delocalization. At infinite temperature, Lucas \cite{Lucas} shows that the Lyapunov exponent governing operator growth stays finite as $N\to\infty$. The question asked here is what can be proved about the exponent of the ladder at positive inverse temperature $\beta$, starting from the Schwinger--Dyson equation.
+The mathematical literature on the model deals mostly with the Hamiltonian itself. He \cite{He} proved that the large-$N$ free energy at every temperature, and the limit of the spectral edge, are given by the solution of the Schwinger--Dyson equation. Li, Tan and Yao \cite{LTY} give another derivation of both, describe the zero-temperature solution at long times and find the next terms of the pressure at low temperature. The expected operator norm when the interaction order grows with $N$ is determined by Basu, Kothari and Midha \cite{BKM}, and Benigni and Cipolloni \cite{BC} prove a local law and eigenvector delocalization. At infinite temperature, Lucas \cite{Lucas} shows that the Lyapunov exponent governing operator growth stays finite as $N\to\infty$. Also at infinite temperature, Parker and coauthors \cite{PCASA} bound such exponents by twice the growth rate of the Lanczos coefficients, and Avdoshkin and Dymarsky \cite{AD} prove bounds on the growth of operators under Euclidean evolution. The question asked here is what can be proved about the exponent of the ladder at positive inverse temperature $\beta$, starting from the Schwinger--Dyson equation.
 
 \subsection*{Results}
-Let $G$ be the Euclidean two-point function at inverse temperature $\beta$, let $\mu_\beta$ be its spectral measure, and let $\lambda_L(\beta)$ be the exponent defined from the ladder operator $K_\lambda$ in \cref{sec:model}. Write $a=2/q$\nt{a} and $I_r(x)=[x-r,x+r]$\nt{I}.
+Let $G$ be the Euclidean two-point function at inverse temperature $\beta$, \phantomsection\label{nt:intro-mu}%
+let $\mu_\beta$ be its spectral measure, and let $\lambda_L(\beta)$ be the exponent defined from the ladder operator $K_\lambda$ in \cref{sec:model}. Write $a=2/q$ and $I_r(x)=[x-r,x+r]$.
 
 \begin{theorem}[windows]\label{thm:window}
 There are $C,c_0>0$ depending only on $q$ such that for all $\beta\ge c_0$, all $x\in\R$ and all $c_0/\beta\le r\le 1$,
@@ -58,10 +58,12 @@ There are $C,c_0>0$ depending only on $q$ such that for all $\beta\ge c_0$, all 
 \end{theorem}
 
 \begin{theorem}[upper bound]\label{thm:upper}
-For every $\beta>0$ we have $\lambda_L(\beta)\le 2^{2-q/2}\sqrt{q-1}$. There are\nt{Cq} $C_q,\beta_q$ with $\lambda_L(\beta)\le C_q/\beta$ for all $\beta\ge\beta_q$.
+For every $\beta>0$ we have $\lambda_L(\beta)\le 2^{2-q/2}\sqrt{q-1}$. \phantomsection\label{nt:const-q}%
+There are $C_q,\beta_q$ with $\lambda_L(\beta)\le C_q/\beta$ for all $\beta\ge\beta_q$.
 \end{theorem}
 
-\Cref{thm:window,thm:upper} use only the Schwinger--Dyson equation and the symmetry of the thermal state. The next two statements use in addition two results of \cite{LTY}: the existence of the zero-temperature solution (Theorem~1.1 there) and its long-time behaviour (Lemma~4.1 there). That paper is a preprint. Let\nt{conf}
+\Cref{thm:window,thm:upper} use only the Schwinger--Dyson equation and the symmetry of the thermal state. The next two statements use in addition two results of \cite{LTY}: the existence of the zero-temperature solution (Theorem~1.1 there) and its long-time behaviour (Lemma~4.1 there). That paper is a preprint. \phantomsection\label{nt:conf-bc}%
+Let
 \begin{equation}\label{eq:conf}
 b^q=\frac{(1-a)\tan(\pi a/2)}{2\pi},\qquad c(u)=b\Bigl(\frac{\pi}{\sin\pi u}\Bigr)^{a},\qquad
 k(s)=\frac{\Gamma(3-a)\,\Gamma(a+s)}{\Gamma(1+a)\,\Gamma(2-a+s)} .
@@ -70,22 +72,26 @@ k(s)=\frac{\Gamma(3-a)\,\Gamma(a+s)}{\Gamma(1+a)\,\Gamma(2-a+s)} .
 \begin{theorem}[conformal limit and lower bound]\label{thm:conf}
 As $\beta\to\infty$,
 \begin{enumerate}
-\item $\beta^{2/q}G(\beta u)\to c(u)$ locally uniformly for $u\in(0,1)$;
-\item $\liminf\|K_{2\pi s/\beta}\|\ge k(s)$ for every $s>0$;
+\item \phantomsection\label{nt:conf}%
+$\beta^{2/q}G(\beta u)\to c(u)$ locally uniformly for $u\in(0,1)$;
+\item \phantomsection\label{nt:conf-53}%
+$\liminf\|K_{2\pi s/\beta}\|\ge k(s)$ for every $s>0$;
 \item $\liminf\beta\lambda_L(\beta)\ge 2\pi$.
 \end{enumerate}
 \end{theorem}
 
 For $q=4$ one has $k(s)=3/(1+2s)$. The limit in (1) is the conformal solution of \cite{SachdevYe,MS}, and $k(s)$ is the eigenvalue found in \cite[(3.156)]{MS}. What is proved here is that the solution of the equation at finite $\beta$ converges to the conformal one, and that the spectrum of the ladder operator then reaches at least as high as predicted.
 
-For an upper bound of the same shape put $\theta=2-4/q$\nt{theta0}, and let\nt{nu0}
+\phantomsection\label{nt:theta0}%
+For an upper bound of the same shape put $\theta=2-4/q$, and let
 \begin{equation}\label{eq:nu}
 \nu_\theta(x)=\frac{2^{\theta}e^{x/2}\,|\Gamma(\theta/2+ix/2\pi)|^2}{4\pi^2\Gamma(\theta)},\qquad
 N_q(s)=\inf_{t\in\R}\,(1+t^2)\int_\R\frac{\nu_\theta(x)\,dx}{1+(t-x/\pi s)^2}.
 \end{equation}
 
 \begin{theorem}[explicit constant]\label{thm:const}
-\nt{sstar}Let $s^*_q=\inf\{s>0: N_q(s)>q-1\}$. Then
+\phantomsection\label{nt:nu0}%
+Let $s^*_q=\inf\{s>0: N_q(s)>q-1\}$. Then
 \[
 \limsup_{\beta\to\infty}\frac{\beta\lambda_L(\beta)}{2\pi}\le s^*_q ,
 \]
@@ -109,61 +115,70 @@ The Schwinger--Dyson equation, given at the Matsubara frequencies, extends to an
 \section{The model and the ladder operator}\label{sec:model}
 
 \subsection{The two-point function}
-Constants written $C$ and $c$ depend only on $q$ unless stated otherwise, and may change from line to line. Let $q\ge4$\nt{q} be even, $m=q-1$\nt{m}, and let $\chi_1,\dots,\chi_N$\nt{chi} be Majorana operators, $\{\chi_i,\chi_j\}=\delta_{ij}$. The Hamiltonian is
+\phantomsection\label{nt:q}%
+Constants written $C$ and $c$ depend only on $q$ unless stated otherwise, and may change from line to line. Let $q\ge4$ be even, $m=q-1$, and let $\chi_1,\dots,\chi_N$ be Majorana operators, $\{\chi_i,\chi_j\}=\delta_{ij}$. The Hamiltonian is
 \[
 H=i^{q/2}\sum_{j_1<\dots<j_q}J_{j_1\dots j_q}\,\chi_{j_1}\cdots\chi_{j_q},
 \]
-with independent centred Gaussian couplings $J_{j_1\dots j_q}$\nt{H} of variance $(q-1)!/N^{q-1}$\nt{N}; this is the normalisation $J=1$ of \cite{MS}. At inverse temperature $\beta$\nt{beta} the large-$N$ two-point function $G(\tau)=\lim\frac1N\sum_i\langle\chi_i(\tau)\chi_i\rangle_\beta$, $0<\tau<\beta$, where $\langle X\rangle_\beta=\mathbb E\operatorname{tr}(e^{-\beta H}X)/\mathbb E\operatorname{tr}e^{-\beta H}$ is the annealed thermal average\nt{ang}, has the form
+with independent centred Gaussian couplings $J_{j_1\dots j_q}$ of variance $(q-1)!/N^{q-1}$; this is the normalisation $J=1$ of \cite{MS}. At inverse temperature $\beta$ the large-$N$ two-point function $G(\tau)=\lim\frac1N\sum_i\langle\chi_i(\tau)\chi_i\rangle_\beta$, $0<\tau<\beta$, where $\langle X\rangle_\beta=\mathbb E\operatorname{tr}(e^{-\beta H}X)/\mathbb E\operatorname{tr}e^{-\beta H}$ is the annealed thermal average, has the form
 \begin{equation}\label{eq:G}
 G(\tau)=\tfrac12\int_\R e^{-\tau x}\,\mu(dx),
 \end{equation}
-where $\mu$\nt{mu} is a probability measure with detailed balance, $\mu(-dx)=e^{-\beta x}\mu(dx)$; equivalently $G(\beta-\tau)=G(\tau)$\nt{G}. For a finite positive measure $\eta$ and $v>0$ put
+where $\mu$ is a probability measure with detailed balance, $\mu(-dx)=e^{-\beta x}\mu(dx)$; equivalently $G(\beta-\tau)=G(\tau)$. \phantomsection\label{nt:res-eta}%
+For a finite positive measure $\eta$ and $v>0$ put
 \[
 R_\eta(v)=\int_\R\frac{v}{v^2+x^2}\,\eta(dx),
 \]
-let $\nu=\mu^{*m}$\nt{nu} be the $m$-fold convolution and $S(v)=2^{2-q}R_\nu(v)$\nt{S}, where $R$\nt{R} is as above. The large-$N$ equation $G(i\omega)^{-1}=-i\omega-\Sigma(i\omega)$ with $\Sigma(\tau)=G(\tau)^{q-1}$ reads
+let $\nu=\mu^{*m}$ be the $m$-fold convolution and $S(v)=2^{2-q}R_\nu(v)$, where $R$ is as above. The large-$N$ equation $G(i\omega)^{-1}=-i\omega-\Sigma(i\omega)$ with $\Sigma(\tau)=G(\tau)^{q-1}$ reads
+\phantomsection\label{nt:v}%
 \begin{equation}\label{eq:SD}
 R_\mu(v_n)\,\bigl(v_n+S(v_n)\bigr)=1,\qquad v_n=\frac{(2n+1)\pi}{\beta},\quad n=0,1,2,\dots
 \end{equation}
-at the frequencies $v_n$\nt{v}. Indeed by \eqref{eq:G} and detailed balance $\int_0^\beta e^{iv_n\tau}G(\tau)\,d\tau=iR_\mu(v_n)$, and $G^{m}$ has the form \eqref{eq:G} with $\mu$ replaced by $2^{2-q}\nu$. By \cite[Theorem~2.2]{LTY}, for every $\beta>0$ the finite-$N$ averaged spectral measures converge as $N\to\infty$ to the unique probability measure with detailed balance that satisfies \eqref{eq:SD}. We call it $\mu_\beta$. All statements below are statements about this solution, and \cref{thm:window,thm:upper} hold for any probability measure with detailed balance that satisfies \eqref{eq:SD}.
+at the frequencies $v_n$. Indeed by \eqref{eq:G} and detailed balance $\int_0^\beta e^{iv_n\tau}G(\tau)\,d\tau=iR_\mu(v_n)$, and $G^{m}$ has the form \eqref{eq:G} with $\mu$ replaced by $2^{2-q}\nu$. By \cite[Theorem~2.2]{LTY}, for every $\beta>0$ the finite-$N$ averaged spectral measures converge as $N\to\infty$ to the unique probability measure with detailed balance that satisfies \eqref{eq:SD}. We call it $\mu_\beta$. All statements below are statements about this solution, and \cref{thm:window,thm:upper} hold for any probability measure with detailed balance that satisfies \eqref{eq:SD}.
 
 \subsection{Real time}
-Let $\rho=\frac12(\mu(dx)+\mu(-dx))$\nt{rho}. The averaged anticommutator
+\phantomsection\label{nt:real-rho}%
+Let $\rho=\frac12(\mu(dx)+\mu(-dx))$. The averaged anticommutator
 \[
 \Phi(t)=\lim\frac1N\sum_i\langle\{\chi_i(t),\chi_i\}\rangle_\beta
 \]
-is $\Phi(t)=\int\cos(xt)\,\rho(dx)$\nt{Phi}, and the retarded function in the upper half plane is, up to the factor $-i$, the resolvent
+is $\Phi(t)=\int\cos(xt)\,\rho(dx)$, and the retarded function in the upper half plane is, up to the factor $-i$, the resolvent
 \[
 G^R(z)=\int_\R\frac{\rho(dx)}{z-x}=-i\int_0^\infty e^{izt}\,\Phi(t)\,dt,\qquad\Im z>0.
 \]
-Put $\rho_\Sigma=2^{2-q}\frac12(\nu(dx)+\nu(-dx))$\nt{rhoS} and $\Sigma^R(z)=\int\rho_\Sigma(dx)/(z-x)$\nt{SigR}. Then $G^R$\nt{GR} and $\Sigma^R$ satisfy $F(-\bar z)=-\overline{F(z)}$. The function with its two ends on opposite sides of the thermal circle is
+Put $\rho_\Sigma=2^{2-q}\frac12(\nu(dx)+\nu(-dx))$ and $\Sigma^R(z)=\int\rho_\Sigma(dx)/(z-x)$. Then $G^R$ and $\Sigma^R$ satisfy $F(-\bar z)=-\overline{F(z)}$. The function with its two ends on opposite sides of the thermal circle is
 \[
 G_{\mathrm{lr}}(t)=G(\beta/2+it)=\tfrac12\int_\R e^{-\beta x/2}\cos(xt)\,\mu(dx),
 \]
-which is real by detailed balance, and $V(t)=G_{\mathrm{lr}}(t)^{q-2}$ is nonnegative, even and positive definite; both $G_{\mathrm{lr}}$\nt{Glr} and $V$\nt{V} are bounded by their values at $t=0$.
+which is real by detailed balance, and $V(t)=G_{\mathrm{lr}}(t)^{q-2}$ is nonnegative, even and positive definite; both $G_{\mathrm{lr}}$ and $V$ are bounded by their values at $t=0$.
 
 \subsection{The ladder}
-The retarded kernel\nt{Kker} of \cite[(3.152)]{MS} is
+\phantomsection\label{nt:Gr}%
+The retarded kernel of \cite[(3.152)]{MS} is
 \[
 K(t_1,t_2;t_3,t_4)=(q-1)\,G_{\mathrm r}(t_{13})\,G_{\mathrm r}(t_{24})\,G_{\mathrm{lr}}(t_{34})^{q-2},
 \]
-where $G_{\mathrm r}(t)=1_{t>0}\Phi(t)$\nt{Gr}, with $1_{t>0}$ the indicator of the half line, and $t_{ij}=t_i-t_j$. The exponent is defined in \cite{MS} by the existence of an eigenvalue $1$ with eigenfunction $e^{\lambda(t_1+t_2)/2}f(t_{12})$. Inserting this form, $KF=F$ becomes $f=(q-1)\,\mathcal M(Vf)$, where $\mathcal M$\nt{mult} is the Fourier multiplier $\hat\phi(\omega)\hat\phi(-\omega)$ with $\hat\phi(\omega)=\int_0^\infty\Phi(s)e^{i(\omega+i\lambda/2)s}ds=iG^R(\omega+i\lambda/2)$. By the symmetry of $G^R$ the multiplier equals $|G^R(\omega+i\lambda/2)|^2$. Let $\F$\nt{F} be the unitary Fourier transform on $L^2(\R)$, $(\F f)(\omega)=(2\pi)^{-1/2}\int e^{i\omega t}f(t)\,dt$. Symmetrising, we are led to the bounded nonnegative operator
+where $G_{\mathrm r}(t)=1_{t>0}\Phi(t)$, with $1_{t>0}$ the indicator of the half line, and $t_{ij}=t_i-t_j$. The exponent is defined in \cite{MS} by the existence of an eigenvalue $1$ with eigenfunction $e^{\lambda(t_1+t_2)/2}f(t_{12})$. Inserting this form, $KF=F$ becomes $f=(q-1)\,\mathcal M(Vf)$, where $\mathcal M$ is the Fourier multiplier $\hat\phi(\omega)\hat\phi(-\omega)$ with $\hat\phi(\omega)=\int_0^\infty\Phi(s)e^{i(\omega+i\lambda/2)s}ds=iG^R(\omega+i\lambda/2)$. By the symmetry of $G^R$ the multiplier equals $|G^R(\omega+i\lambda/2)|^2$. \phantomsection\label{nt:fourier}%
+Let $\F$ be the unitary Fourier transform on $L^2(\R)$, $(\F f)(\omega)=(2\pi)^{-1/2}\int e^{i\omega t}f(t)\,dt$. \phantomsection\label{nt:ladder-op}%
+Symmetrising, we are led to the bounded nonnegative operator
 \begin{equation}\label{eq:K}
 K_\lambda=(q-1)\,A_\lambda\,\T\,A_\lambda,\qquad A_\lambda(\omega)=|G^R(\omega+i\lambda/2)|,\qquad \T=\F\,V\,\F^{-1},
 \end{equation}
-on $L^2(\R)$, where $A_\lambda$\nt{A} and $V$ act by multiplication and $\T$\nt{T} is convolution with a positive measure. The operator $K_\lambda$\nt{K} is the object studied below, and we set
+on $L^2(\R)$, where $A_\lambda$ and $V$ act by multiplication and $\T$ is convolution with a positive measure. The operator $K_\lambda$ is the object studied below, and we set
 \[
 \lambda_L(\beta)=\sup\{\lambda>0:\ \|K_\lambda\|\ge1\},
 \]
-with $\sup\emptyset=0$. The norm $\|K_\lambda\|$ is continuous in $\lambda$, because $A_\lambda$ depends continuously on $\lambda$ uniformly in $\omega$, and it tends to $0$ as $\lambda\to\infty$. Hence if the exponent $\lambda_L$\nt{lamL} is positive then $\|K_{\lambda_L}\|=1$, so $1$ lies in the spectrum of $K_{\lambda_L}$. We do not know that it is an eigenvalue. The identification of $\lambda_L$ with the growth rate of the out-of-time-order correlator of the finite-$N$ model at order $1/N$ is that of \cite{Kitaev,MS}; we do not prove it.
+with $\sup\emptyset=0$. The norm $\|K_\lambda\|$ is continuous in $\lambda$, because $A_\lambda$ depends continuously on $\lambda$ uniformly in $\omega$, and it tends to $0$ as $\lambda\to\infty$. Hence if the exponent $\lambda_L$ is positive then $\|K_{\lambda_L}\|=1$, so $1$ lies in the spectrum of $K_{\lambda_L}$. We do not know that it is an eigenvalue. The identification of $\lambda_L$ with the growth rate of the out-of-time-order correlator of the finite-$N$ model at order $1/N$ is that of \cite{Kitaev,MS}; we do not prove it. The exponent defined through the retarded kernel is studied further by Kitaev and Suh \cite{KS} and by Gu and Kitaev \cite{GK}.
 
 Complex exponents do no better than real ones.
 
 \begin{lemma}\label{lem:complex}
-Let $\lambda=2y+2i\kappa$ with $y>0$, and let $B=(q-1)D\,\T$, where $D$\nt{D} is multiplication by $-G^R(\omega-\kappa+iy)\,G^R(-\omega-\kappa+iy)$. Then the spectral radius\nt{spr} of $B$ is at most $\|K_{2y}\|$. In particular $1$ is not in the spectrum of $B$ if $2y>\lambda_L$.
+\phantomsection\label{nt:D}%
+Let $\lambda=2y+2i\kappa$ with $y>0$, and let $B=(q-1)D\,\T$, where $D$ is multiplication by $-G^R(\omega-\kappa+iy)\,G^R(-\omega-\kappa+iy)$. Then the spectral radius of $B$ is at most $\|K_{2y}\|$. In particular $1$ is not in the spectrum of $B$ if $2y>\lambda_L$.
 \end{lemma}
 
 \begin{proof}
+\phantomsection\label{nt:spr}%
 The substitution above with complex $\lambda$ gives the operator $B$. Write $D=U|D|$ with $|U|=1$. By the symmetry of $G^R$, $|D|=A_{+}A_{-}$ with $A_\pm(\omega)=A_{2y}(\omega\pm\kappa)$. Since two products $XY$ and $YX$ have the same spectral radius,
 \[
 \mathrm{spr}(U|D|\T)=\mathrm{spr}\bigl(|D|^{1/2}\T U|D|^{1/2}\bigr)\le\bigl\||D|^{1/2}\T^{1/2}\bigr\|\,\bigl\|\T^{1/2}U|D|^{1/2}\bigr\|=\bigl\||D|^{1/2}\T^{1/2}\bigr\|^2 .
@@ -182,7 +197,8 @@ For $\Im z>0$, $G^R(z)=\bigl(z-\Sigma^R(z)\bigr)^{-1}$.
 \end{lemma}
 
 \begin{proof}
-At $z=iv$ the odd parts of the integrands cancel, so $G^R(iv)=-iR_\mu(v)$ and $\Sigma^R(iv)=-iS(v)$. Thus \eqref{eq:SD} is the asserted identity at $z=iv_n$. Put $h_0=\pi/2\beta$\nt{h0}. On $\{\Im z>h_0\}$ both sides are holomorphic and bounded by $1/h_0$, because $\Im\Sigma^R\le0$. Their difference vanishes at the points $iv_n$. In the variable $z-ih_0$ these are the points $i(v_n-h_0)$ of the upper half plane, and $\sum_n (v_n-h_0)/(1+(v_n-h_0)^2)=\infty$, so the Blaschke condition for the zeros of a bounded holomorphic function \cite[Ch.~II]{Garnett} fails. Hence the difference vanishes identically on $\{\Im z>h_0\}$, and therefore on the upper half plane.
+\phantomsection\label{nt:h0}%
+At $z=iv$ the odd parts of the integrands cancel, so $G^R(iv)=-iR_\mu(v)$ and $\Sigma^R(iv)=-iS(v)$. Thus \eqref{eq:SD} is the asserted identity at $z=iv_n$. Put $h_0=\pi/2\beta$. On $\{\Im z>h_0\}$ both sides are holomorphic and bounded by $1/h_0$, because $\Im\Sigma^R\le0$. Their difference vanishes at the points $iv_n$. In the variable $z-ih_0$ these are the points $i(v_n-h_0)$ of the upper half plane, and $\sum_n (v_n-h_0)/(1+(v_n-h_0)^2)=\infty$, so the Blaschke condition for the zeros of a bounded holomorphic function \cite[Ch.~II]{Garnett} fails. Hence the difference vanishes identically on $\{\Im z>h_0\}$, and therefore on the upper half plane.
 \end{proof}
 
 In particular $R_\mu(v)\,(v+S(v))=1$ holds for all $v>0$. The next lemma also applies to $\beta=\infty$, that is, to a probability measure on $[0,\infty)$ satisfying this identity.
@@ -192,6 +208,7 @@ For every $r>0$ and every $\beta$, $\mu(I_r(0))\le 2(mr)^{a}$.
 \end{lemma}
 
 \begin{proof}
+\phantomsection\label{nt:pmass}%
 Let $v=mr$ and $p=\mu(I_r(0))$. Then $\nu(I_v(0))\ge p^m$, so $S(v)\ge 2^{2-q}\,p^m\,v/(2v^2)$. Also $R_\mu(v)\ge p\,v/(v^2+r^2)\ge p/2v$. Since $R_\mu\le 1/S$ we get $p/2v\le 2^{q-1}v/p^m$, that is, $p^q\le 2^qv^2$.
 \end{proof}
 
@@ -208,11 +225,13 @@ R_\mu(v)\le\frac1v\Bigl[\mu(I_v(0))+\sum_{j\ge0}4^{-j}\mu(I_{2^{j+1}v}(0))\Bigr]
 \end{proof}
 
 \begin{lemma}\label{lem:lowmass}
-There are $c_1>0$ and $L\ge1$\nt{L} depending only on $q$ such that $\mu(I_r(0))\ge c_1r^a$ whenever $2L/\beta\le r\le1$. Moreover $S(v)\le Cv^{1-a}$ for $v\ge 2/\beta$.
+\phantomsection\label{nt:const-c1}%
+There are $c_1>0$ and $L\ge1$ depending only on $q$ such that $\mu(I_r(0))\ge c_1r^a$ whenever $2L/\beta\le r\le1$. Moreover $S(v)\le Cv^{1-a}$ for $v\ge 2/\beta$.
 \end{lemma}
 
 \begin{proof}
-Let $r\ge 2/\beta$ and $\Lambda(r)=\int e^{-x/r}\mu(dx)$\nt{Lam}. Since $1/r\le\beta/2$, detailed balance gives $\int_{x<0}e^{-x/r}\mu(dx)\le\int_{x>0}e^{-x/r}\mu(dx)$. So $\Lambda(r)\le 2\sum_{j\ge0}e^{-j}\mu(I_{(j+1)r}(0))\le Cr^a$ by \cref{lem:upmass}. Since $x\le r$ on $I_r(0)$ and $\nu=\mu^{*m}$,
+\phantomsection\label{nt:Lam}%
+Let $r\ge 2/\beta$ and $\Lambda(r)=\int e^{-x/r}\mu(dx)$. Since $1/r\le\beta/2$, detailed balance gives $\int_{x<0}e^{-x/r}\mu(dx)\le\int_{x>0}e^{-x/r}\mu(dx)$. So $\Lambda(r)\le 2\sum_{j\ge0}e^{-j}\mu(I_{(j+1)r}(0))\le Cr^a$ by \cref{lem:upmass}. Since $x\le r$ on $I_r(0)$ and $\nu=\mu^{*m}$,
 \[
 \nu(I_r(0))\le e\int e^{-x/r}\nu(dx)=e\,\Lambda(r)^m\le Cr^{am}=Cr^{2-a}.
 \]
@@ -220,7 +239,8 @@ The splitting used in \cref{lem:G}, applied to $\nu$, gives for $v\ge 2/\beta$
 \[
 S(v)\le\frac{2^{2-q}}{v}\Bigl[\nu(I_v(0))+\sum_{j\ge0}4^{-j}\nu(I_{2^{j+1}v}(0))\Bigr]\le Cv^{1-a},
 \]
-the series converging because $4^{-j}2^{j(2-a)}=2^{-ja}$. Hence for $2/\beta\le v\le1$ we have $R_\mu(v)=1/(v+S(v))\ge c_2v^{a-1}$ with a constant $c_2>0$. On the other hand, for $L\ge1$, the same splitting with the threshold $Lv$ in place of $v$ gives
+the series converging because $4^{-j}2^{j(2-a)}=2^{-ja}$. \phantomsection\label{nt:const-c2}%
+Hence for $2/\beta\le v\le1$ we have $R_\mu(v)=1/(v+S(v))\ge c_2v^{a-1}$ with a constant $c_2>0$. On the other hand, for $L\ge1$, the same splitting with the threshold $Lv$ in place of $v$ gives
 \[
 R_\mu(v)\le\frac{\mu(I_{Lv}(0))}{v}+\sum_{j\ge0}\frac{\mu(I_{2^{j+1}Lv}(0))}{4^jL^2v}\le\frac{\mu(I_{Lv}(0))}{v}+C'L^{a-2}v^{a-1}.
 \]
@@ -231,17 +251,20 @@ For $\beta=\infty$ the same argument shows that $S(v)\le Cv^{1-a}$ for all $v>0$
 
 \section{Regularity of the spectral measure}\label{sec:window}
 
-Let $\xi=\mu^{*(q-2)}$\nt{xi}, let $P_y(u)=y/\pi(u^2+y^2)$\nt{Py} be the Poisson kernel, and let
+\phantomsection\label{nt:xi}%
+Let $\xi=\mu^{*(q-2)}$, let $P_y(u)=y/\pi(u^2+y^2)$ be the Poisson kernel, and let
 \[
 M(y)=\inf_{x\in\R}\frac{(P_y*\xi)(x)}{P_y(x)}=\inf_{t\in\R}\,(1+t^2)\int_\R\frac{\xi(dw)}{1+(t-w/y)^2}.
 \]
 
 \begin{lemma}\label{lem:A}
-For all $x\in\R$ and $y>0$, $|G^R(x+iy)|^2\le 2^{q-2}/M(y)$. Moreover $M(y)>0$, $M(y)\ge\xi(I_y(0))/5$, and the function $M$\nt{M} is nondecreasing.
+\phantomsection\label{nt:M}%
+For all $x\in\R$ and $y>0$, $|G^R(x+iy)|^2\le 2^{q-2}/M(y)$. Moreover $M(y)>0$, $M(y)\ge\xi(I_y(0))/5$, and the function $M$ is nondecreasing.
 \end{lemma}
 
 \begin{proof}
-Put $z=x+iy$, $p=-\Im G^R(z)=\pi(P_y*\rho)(x)>0$ and $\varsigma=-\Im\Sigma^R(z)$\nt{vs}. By the definition of $M$,
+\phantomsection\label{nt:vs}%
+Put $z=x+iy$, $p=-\Im G^R(z)=\pi(P_y*\rho)(x)>0$ and $\varsigma=-\Im\Sigma^R(z)$. By the definition of $M$,
 \[
 (P_y*\nu)(x)=\int\mu(du)\,(P_y*\xi)(x-u)\ge M(y)\,(P_y*\mu)(x).
 \]
@@ -251,7 +274,8 @@ The function of $t$ under the second infimum is positive and continuous, and by 
 \end{proof}
 
 \begin{proof}[Proof of \cref{thm:window}]
-Since $\xi(I_y(0))\ge\mu(I_{y/(q-2)}(0))^{q-2}$, \cref{lem:A,lem:lowmass} give $M(y)\ge c\,y^{a(q-2)}=c\,y^{2-2a}$ for $c_0/\beta\le y\le1$, where $c_0=2L(q-2)$\nt{c0}. Hence $|G^R(x+iy)|\le Cy^{a-1}$ for every $x$. Finally
+\phantomsection\label{nt:c0}%
+Since $\xi(I_y(0))\ge\mu(I_{y/(q-2)}(0))^{q-2}$, \cref{lem:A,lem:lowmass} give $M(y)\ge c\,y^{a(q-2)}=c\,y^{2-2a}$ for $c_0/\beta\le y\le1$, where $c_0=2L(q-2)$. Hence $|G^R(x+iy)|\le Cy^{a-1}$ for every $x$. Finally
 \[
 -\Im G^R(x+iy)=\int\frac{y\,\rho(dx')}{(x-x')^2+y^2}\ge\frac{\rho(I_y(x))}{2y}\ge\frac{\mu(I_y(x))}{4y},
 \]
@@ -261,11 +285,13 @@ so $\mu(I_y(x))\le 4y\,|G^R(x+iy)|\le 4Cy^a$.
 The bound is uniform in the position of the window and in $\beta$. It says nothing about windows narrower than $c_0/\beta$, so it does not exclude atoms at a fixed temperature. It has two consequences. \Cref{fig:windows} shows the quantity it bounds.
 
 \begin{corollary}\label{cor:ground}
-Let $\rho_*$\nt{rhostar} be a weak limit of the symmetrised measures $\rho_{\beta}$ along a sequence $\beta\to\infty$. Then $\rho_*(I_r(x))\le Cr^{2/q}$ for all $x$ and all $0<r\le1$. In particular $\rho_*$ has no atoms.
+\phantomsection\label{nt:rhostar}%
+Let $\rho_*$ be a weak limit of the symmetrised measures $\rho_{\beta}$ along a sequence $\beta\to\infty$. Then $\rho_*(I_r(x))\le Cr^{2/q}$ for all $x$ and all $0<r\le1$. In particular $\rho_*$ has no atoms.
 \end{corollary}
 
 \begin{proof}
-For open windows the bound follows from \cref{thm:window} and the portmanteau theorem, and a closed window lies in a slightly larger open one.
+For $r<1$, a closed window of half-width $r$ lies in the open window of half-width $r'\in(r,1)$ about the same point, so the bound follows from \cref{thm:window} and the portmanteau theorem on letting $r'$ decrease to $r$. \phantomsection\label{nt:I-one}%
+For $r=1$ write $I_1(x)=I_{1/2}(x-\frac12)\cup I_{1/2}(x+\frac12)$ and enlarge $C$.
 \end{proof}
 
 \begin{corollary}\label{cor:decay}
@@ -273,7 +299,8 @@ For $\beta\ge c_0$ and $1\le T\le\beta/c_0$, $\int_0^T\Phi(t)^2\,dt\le C\,T^{1-2
 \end{corollary}
 
 \begin{proof}
-We have $\int_0^T\Phi^2\le e\int_0^\infty e^{-t/T}\Phi(t)^2dt$. Writing $\Phi^2$ as a double integral against $\rho$ and using the symmetry of $\rho$, the right side equals $e\iint Q(x-x')\,\rho(dx)\rho(dx')$ with $Q(u)=T/(1+T^2u^2)$\nt{Q}. For each $x$,
+\phantomsection\label{nt:Q}%
+We have $\int_0^T\Phi^2\le e\int_0^\infty e^{-t/T}\Phi(t)^2dt$. Writing $\Phi^2$ as a double integral against $\rho$ and using the symmetry of $\rho$, the right side equals $e\iint Q(x-x')\,\rho(dx)\rho(dx')$ with $Q(u)=T/(1+T^2u^2)$. For each $x$,
 \[
 \int Q(x-x')\,\rho(dx')\le T\sum_{j\ge0}\frac{\rho(I_{(j+1)/T}(x))}{1+j^2}\le C\,T^{1-a}\sum_{j\ge0}\frac{(j+1)^a}{1+j^2}
 \]
@@ -288,7 +315,8 @@ by \cref{thm:window}, the bound being trivial when $(j+1)/T>1$.
 \section{Upper bounds on the exponent}\label{sec:upper}
 
 \begin{proposition}\label{prop:A}
-Let $Z=(2G(\beta/2))^{q-2}$\nt{Z}. Then $\|K_\lambda\|\le(q-1)Z/M(\lambda/2)$. Consequently $\lambda_L\le\lambda$ whenever $M(\lambda/2)>(q-1)Z$.
+\phantomsection\label{nt:Z}%
+Let $Z=(2G(\beta/2))^{q-2}$. Then $\|K_\lambda\|\le(q-1)Z/M(\lambda/2)$. Consequently $\lambda_L\le\lambda$ whenever $M(\lambda/2)>(q-1)Z$.
 \end{proposition}
 
 \begin{proof}
@@ -298,68 +326,79 @@ The norm of $\T$ is $\sup_tV(t)=V(0)=G(\beta/2)^{q-2}$. By \eqref{eq:K} and \cre
 \begin{proof}[Proof of \cref{thm:upper}]
 Since $|G^R(\omega+i\lambda/2)|\le 2/\lambda$ and $G(\beta/2)\le G(0+)=\frac12$, we have $\|K_\lambda\|\le(q-1)\,(4/\lambda^2)\,2^{2-q}$, which is less than $1$ when $\lambda>2^{2-q/2}\sqrt{q-1}$.
 
-For large $\beta$, \cref{lem:G} gives $Z\le C\beta^{-\theta}$ with $\theta=a(q-2)=2-2a$\nt{theta}. Let $\lambda=2y$. By \cref{lem:A,lem:lowmass}, $M(y)\ge c\min(y,1)^{\theta}$ for $y\ge c_0/\beta$; for $y\ge1$ we use $\xi(I_y(0))\ge\xi(I_1(0))$. So \cref{prop:A} gives $\|K_{\lambda}\|\le C'\,(\beta\min(y,1))^{-\theta}$ for $\lambda\ge 2y$, which is less than $1$ if $\beta y$ and $\beta$ are large enough.
+For large $\beta$, \cref{lem:G} gives $Z\le C\beta^{-\theta}$ with $\theta=a(q-2)=2-2a$. Let $\lambda=2y$. By \cref{lem:A,lem:lowmass}, $M(y)\ge c\min(y,1)^{\theta}$ for $y\ge c_0/\beta$; for $y\ge1$ we use $\xi(I_y(0))\ge\xi(I_1(0))$. So \cref{prop:A} gives $\|K_{\lambda}\|\le C'\,(\beta\min(y,1))^{-\theta}$ for $\lambda\ge 2y$, which is less than $1$ if $\beta y$ and $\beta$ are large enough.
 \end{proof}
 
 The first bound is smaller than $2\pi/\beta$ when $\beta<2\pi\,2^{q/2-2}/\sqrt{q-1}$; for $q=4$ this is $\beta<2\pi/\sqrt3$, about $3.63$.
 
 \section{The conformal limit}\label{sec:conf}
 
-In this section we prove part (1) of \cref{thm:conf}. Let $\rho_0$\nt{rho0} be the zero-temperature spectral measure of \cite[Theorem~1.1]{LTY}: the probability measure on $[0,\infty)$ with $R_{\rho_0}(v)\,(v+S_0(v))=1$ for all $v>0$, where $S_0=2^{2-q}R_{\rho_0^{*m}}$\nt{S0}. Put $g(t)=\frac12\int e^{-tx}\rho_0(dx)$\nt{g}. By \cite[Lemma~4.1]{LTY},
+\phantomsection\label{nt:rho0}%
+In this section we prove part (1) of \cref{thm:conf}. Let $\rho_0$ be the zero-temperature spectral measure of \cite[Theorem~1.1]{LTY}: the probability measure on $[0,\infty)$ with $R_{\rho_0}(v)\,(v+S_0(v))=1$ for all $v>0$, where $S_0=2^{2-q}R_{\rho_0^{*m}}$. Put $g(t)=\frac12\int e^{-tx}\rho_0(dx)$. By \cite[Lemma~4.1]{LTY},
 \begin{equation}\label{eq:LTY}
 g(t)=b\,t^{-a}\,(1+o(1)),\qquad t\to\infty,
 \end{equation}
 with $b$ as in \eqref{eq:conf}. Since $g$ is a Laplace transform, $g\le\frac12$ and $|g'(t)|\le (2/et)\,g(t/2)$, so $g(t)\le C\min(1,t^{-a})$ and $|g'(t)|\le Ct^{-1-a}$.
 
 \subsection*{Coefficients}
-Let $\omega_n=(2n+1)\pi$\nt{om}. For a function $f$ on $(0,1)$ with $f(u)=f(1-u)$ and $u(1-u)f(u)$ integrable, write $f_n=\int_0^1f(u)\sin(\omega_nu)\,du$\nt{fn}. These coefficients determine $f$ when $f$ is integrable, and for $f,h\in L^2$
+\phantomsection\label{nt:om}%
+Let $\omega_n=(2n+1)\pi$. For a function $f$ on $(0,1)$ with $f(u)=f(1-u)$ and $u(1-u)f(u)$ integrable, write $f_n=\int_0^1f(u)\sin(\omega_nu)\,du$. These coefficients determine $f$ when $f$ is integrable, and for $f,h\in L^2$
 \begin{equation}\label{eq:pars}
 \sum_{n\ge0}f_nh_n=\int_0^{1/2}f(u)h(u)\,du .
 \end{equation}
-Put $\delta=\beta^{-a}$\nt{delta} and $Y(u)=\beta^aG(\beta u)$\nt{Y}, where $G$ belongs to $\mu_\beta$. A change of variables gives $Y_n=\beta^{a-1}R_\mu(v_n)$ and, since $am=2-a$, $(Y^m)_n=\beta^{1-a}S(v_n)$. Hence \eqref{eq:SD} reads
+\phantomsection\label{nt:delta-Y}%
+Put $\delta=\beta^{-a}$ and $Y(u)=\beta^aG(\beta u)$, where $G$ belongs to $\mu_\beta$. A change of variables gives $Y_n=\beta^{a-1}R_\mu(v_n)$ and, since $am=2-a$, $(Y^m)_n=\beta^{1-a}S(v_n)$. Hence \eqref{eq:SD} reads
 \begin{equation}\label{eq:Y}
 Y_n\,\bigl(\delta\omega_n+(Y^m)_n\bigr)=1 .
 \end{equation}
 By \cref{lem:G}, $Y_n\le C\omega_n^{a-1}$ and $Y(u)\le Cu^{-a}$ for $u\le\frac12$, uniformly in $\beta$. By \eqref{eq:Y}, also $Y_n\le 1/\delta\omega_n$.
 
 \subsection*{An approximate solution}
-We use the trial functions of \cite[Section~5]{LTY}. Let\nt{hl}
+\phantomsection\label{nt:hl}%
+We use the trial functions of \cite[Section~5]{LTY}. Let
 \[
 h(u)=\beta^ag(\beta u),\qquad\ell(u)=b\,u^{-a},\qquad k_1=h-\ell,\qquad k_m=h^m-\ell^m,
 \]
-and for a function $f$ on $(0,\infty)$ let $(\Pe f)(u)=f(u)+\sum_{j\ge1}(-1)^j\bigl(f(j+u)-f(j-u)\bigr)$. Suppose that $f$ is a difference of monotone functions that tend to $0$, that $tf(t)$ is integrable at $0$, and that $|f'(t)|\le Ct^{-1-a}$ for $t\ge\frac12$. Then the series converges on $(0,1)$, the sum satisfies $\Pe f(u)=\Pe f(1-u)$, and $(\Pe f)_n=2\int_0^\infty f(t)\sin(\omega_nt)\,dt$. These conditions hold for $h$, $h^m$, $\ell$, $\ell^m$. Set
+and for a function $f$ on $(0,\infty)$ let $(\Pe f)(u)=f(u)+\sum_{j\ge1}(-1)^j\bigl(f(j+u)-f(j-u)\bigr)$. Suppose that $f$ is a difference of monotone functions that tend to $0$, that $tf(t)$ is integrable at $0$, and that $|f'(t)|\le Ct^{-1-a}$ for $t\ge\frac12$. \phantomsection\label{nt:sym-P}%
+Then the series converges on $(0,1)$, the sum satisfies $\Pe f(u)=\Pe f(1-u)$, and $(\Pe f)_n=2\int_0^\infty f(t)\sin(\omega_nt)\,dt$. These conditions hold for $h$, $h^m$, $\ell$, $\ell^m$. \phantomsection\label{nt:approx-X}%
+Set
 \[
 X=c+\Pe k_1,\qquad\widetilde\Sigma=c^m+\Pe k_m .
 \]
-The operator $\Pe$\nt{Pe} thus produces symmetric functions $X$ and $\widetilde\Sigma$\nt{X}.
+The operator $\Pe$ thus produces symmetric functions $X$ and $\widetilde\Sigma$.
 
 The coefficients of the pieces are explicit. First, $(\Pe h)_n=\beta^{a-1}R_{\rho_0}(v_n)$ and $(\Pe h^m)_n=\beta^{1-a}S_0(v_n)$, so that
 \begin{equation}\label{eq:h}
 (\Pe h)_n\,\bigl(\delta\omega_n+(\Pe h^m)_n\bigr)=1 .
 \end{equation}
-Second, $(\Pe\ell)_n=r_n:=d_0\,\omega_n^{a-1}$ with $d_0=2b\,\Gamma(1-a)\cos(\pi a/2)$\nt{d0}, and the choice of $b$ gives $(\Pe\ell^m)_n=1/r_n$. Third, the classical integral of $(\sin\pi u)^{-a}\sin((2n+1)\pi u)$ (and its analytic continuation in $a$) gives
+Second, $(\Pe\ell)_n=r_n:=d_0\,\omega_n^{a-1}$ with $d_0=2b\,\Gamma(1-a)\cos(\pi a/2)$, and the choice of $b$ gives $(\Pe\ell^m)_n=1/r_n$. Third, the classical integral of $(\sin\pi u)^{-a}\sin((2n+1)\pi u)$ (and its analytic continuation in $a$) gives
+\phantomsection\label{nt:sine-c}%
 \[
 c_n=r_n\,\gamma_n,\qquad(c^m)_n=\frac{1}{r_n\gamma_n},\qquad\gamma_n=(n+\tfrac12)^{1-a}\,\frac{\Gamma(n+\frac12+\frac a2)}{\Gamma(n+\frac32-\frac a2)}=1+O\bigl((n+1)^{-2}\bigr).
 \]
-Let $\alpha_n=R_{\rho_0}(v_n)/d_0v_n^{a-1}$, so that $(\Pe h)_n=r_n\alpha_n$; here $r_n$\nt{rn}, $\gamma_n$\nt{gam} and $\alpha_n$\nt{alpha} are positive. A short computation with \eqref{eq:h} gives\nt{xn}
+Let $\alpha_n=R_{\rho_0}(v_n)/d_0v_n^{a-1}$, so that $(\Pe h)_n=r_n\alpha_n$; here $r_n$, $\gamma_n$ and $\alpha_n$ are positive. A short computation with \eqref{eq:h} gives
 \begin{equation}\label{eq:Xx}
 X_n=r_n\,(\alpha_n+\gamma_n-1),\qquad x_n:=X_n\bigl(\delta\omega_n+\widetilde\Sigma_n\bigr)=1+(1-\alpha_n)(\gamma_n-1)\Bigl(\frac1{\gamma_n}+\frac1{\alpha_n}\Bigr).
 \end{equation}
 
 \begin{lemma}\label{lem:trial}
+\phantomsection\label{nt:alpha}%
 There is $\beta_1$ such that for $\beta\ge\beta_1$ and all $n$: $X_n>0$, $Y_n/X_n\le C$ and $|x_n-1|\le C\omega_n^{a-2}$. For every fixed $n$, $\alpha_n\to1$, $x_n\to1$ and $X_n\to c_n$ as $\beta\to\infty$.
 \end{lemma}
 
 \begin{proof}
+\phantomsection\label{nt:d0}%
 For fixed $n$ we have $v_n\to0$. Now $v^{1-a}R_{\rho_0}(v)=2v^{1-a}\int_0^\infty g(t)\sin(vt)\,dt$, and after the substitution $s=vt$ the monotonicity of $g$, \eqref{eq:LTY} and dominated convergence show that this tends to $d_0$ as $v\to0$; so $\alpha_n\to1$. Uniformly, $\alpha_n\le C$ by the second part of \cref{lem:G}, whose proof applies at $\beta=\infty$, and \cref{lem:lowmass} at $\beta=\infty$ gives $R_{\rho_0}(v)=1/(v+S_0(v))\ge 1/(v+Cv^{1-a})$, so $1/\alpha_n\le C(1+v_n^a)$. Since $\gamma_n$ is bounded below and $\gamma_n-1=O(\omega_n^{-2})$, we have $|\gamma_n-1|(1+v_n^a)\to0$ as $n\to\infty$ uniformly in $\beta\ge1$. With $\alpha_n\to1$ for the remaining finitely many $n$, this shows $X_n\ge c\,r_n\alpha_n=c\,(\Pe h)_n>0$ for large $\beta$. The bound on $|x_n-1|$ and the limits follow from \eqref{eq:Xx}. Finally $(\Pe h)_n=\beta^{a-1}/(v_n+S_0(v_n))$ is at least $c\,\omega_n^{a-1}$ if $v_n\le1$ and at least $c/\delta\omega_n$ if $v_n>1$, while $Y_n\le\min(C\omega_n^{a-1},1/\delta\omega_n)$.
 \end{proof}
 
 \begin{lemma}\label{lem:defect}
-Let $E=X^m-\widetilde\Sigma$\nt{E}. On $(0,\frac12]$ we have $|E(u)|\le Cu^{2a-1}$ uniformly in $\beta\ge1$, and $E(u)\to0$ as $\beta\to\infty$.
+\phantomsection\label{nt:E}%
+Let $E=X^m-\widetilde\Sigma$. On $(0,\frac12]$ we have $|E(u)|\le Cu^{2a-1}$ uniformly in $\beta\ge1$, and $E(u)\to0$ as $\beta\to\infty$.
 \end{lemma}
 
 \begin{proof}
-Write $X=h+c_*+e_1$\nt{cstar} with $c_*=c-\ell=O(u^{2-a})$ and $e_1=\Pe k_1-k_1$. Then $h\le Cu^{-a}$, and $h\to\ell$ pointwise by \eqref{eq:LTY}. Since $|h'(t)|\le Ct^{-1-a}$ uniformly in $\beta$, the $j$th term of $e_1$ is bounded by $Cu\,(j-\frac12)^{-1-a}$; hence $|e_1|\le Cu$ and, by dominated convergence, $e_1\to0$. The same applies to $e_2=\Pe k_m-k_m$\nt{e2}, because $|(h^m)'(t)|\le Ct^{-1-am}$. Now
+\phantomsection\label{nt:cstar}%
+Write $X=h+c_*+e_1$ with $c_*=c-\ell=O(u^{2-a})$ and $e_1=\Pe k_1-k_1$. Then $h\le Cu^{-a}$, and $h\to\ell$ pointwise by \eqref{eq:LTY}. Since $|h'(t)|\le Ct^{-1-a}$ uniformly in $\beta$, the $j$th term of $e_1$ is bounded by $Cu\,(j-\frac12)^{-1-a}$; hence $|e_1|\le Cu$ and, by dominated convergence, $e_1\to0$. The same applies to $e_2=\Pe k_m-k_m$, because $|(h^m)'(t)|\le Ct^{-1-am}$. Now
 \[
 E=\bigl[(h+c_*+e_1)^m-h^m\bigr]-\bigl[(\ell+c_*)^m-\ell^m\bigr]-e_2 .
 \]
@@ -367,7 +406,8 @@ Both brackets are at most $C(u^{-a})^{m-1}u=Cu^{2a-1}$, because $a(m-1)=2-2a$, a
 \end{proof}
 
 \begin{proof}[Proof of \cref{thm:conf}, part (1)]
-For each $\beta$ the functions $X$, $Y$ and $E$ are bounded. Put $\varepsilon_n=\delta\omega_n+(X^m)_n-1/X_n=E_n+(x_n-1)/X_n$\nt{eps}. Subtracting \eqref{eq:Y}, multiplying by $X_n-Y_n$, summing and using \eqref{eq:pars} gives, with $d=X-Y$\nt{d},
+\phantomsection\label{nt:eps}%
+For each $\beta$ the functions $X$, $Y$ and $E$ are bounded. Put $\varepsilon_n=\delta\omega_n+(X^m)_n-1/X_n=E_n+(x_n-1)/X_n$. Subtracting \eqref{eq:Y}, multiplying by $X_n-Y_n$, summing and using \eqref{eq:pars} gives, with $d=X-Y$,
 \[
 \int_0^{1/2}d\,(X^m-Y^m)\,du+\sum_{n\ge0}\frac{(X_n-Y_n)^2}{X_nY_n}=\int_0^{1/2}d\,E\,du+\sum_{n\ge0}(X_n-Y_n)\,\frac{x_n-1}{X_n}.
 \]
@@ -389,35 +429,39 @@ The functions $Y$ are convex, decreasing on $(0,\frac12]$ and bounded there by $
 
 \section{The conformal ladder and the lower bound}\label{sec:ladder}
 
-Let $\sigma_\beta$\nt{sig} be the image of $\mu_\beta$ under $x\mapsto\beta x$, multiplied by $\beta^a$. Then $Y(u)=\frac12\int e^{-uy}\sigma_\beta(dy)$. By \cref{thm:conf}(1) the measures $\sigma_\beta$ converge vaguely to the measure $\sigma_0$\nt{sig0} with $\frac12\int e^{-uy}\sigma_0(dy)=c(u)$, $0<u<1$. In the variables $x=\beta\omega$, $\tau=t/\beta$ the powers of $\beta$ in \eqref{eq:K} cancel: $K_{2\pi s/\beta}$ is unitarily equivalent to
+\phantomsection\label{nt:sig}%
+Let $\sigma_\beta$ be the image of $\mu_\beta$ under $x\mapsto\beta x$, multiplied by $\beta^a$. Then $Y(u)=\frac12\int e^{-uy}\sigma_\beta(dy)$. By \cref{thm:conf}(1) the measures $\sigma_\beta$ converge vaguely to the measure $\sigma_0$ with $\frac12\int e^{-uy}\sigma_0(dy)=c(u)$, $0<u<1$. \phantomsection\label{nt:scaled}%
+In the variables $x=\beta\omega$, $\tau=t/\beta$ the powers of $\beta$ in \eqref{eq:K} cancel: $K_{2\pi s/\beta}$ is unitarily equivalent to
 \begin{equation}\label{eq:scaled}
 (q-1)\,a_\beta\,\F\,V_\beta\,\F^{-1}a_\beta,
 \end{equation}
-where $V_\beta(\tau)=Y(\tfrac12+i\tau)^{q-2}$\nt{Vbeta} and
+where $V_\beta(\tau)=Y(\tfrac12+i\tau)^{q-2}$ and
 \[
 a_\beta(x)=\Bigl|\int_\R\frac{\tfrac12(\sigma_\beta(dy)+\sigma_\beta(-dy))}{x+i\pi s-y}\Bigr| .
 \]
 
 \begin{proof}[Proof of \cref{thm:conf}, parts (2) and (3)]
+\phantomsection\label{nt:Vbeta}%
 In the strip $0<\Re u<1$ the function $Y$ is holomorphic and $|Y(u+i\tau)|\le Y(u)$. By Vitali's theorem $Y$ converges there to the continuation of $c$. Hence
 \[
 V_\beta(\tau)\to V_0(\tau)=b^{q-2}\Bigl(\frac{\pi}{\cosh\pi\tau}\Bigr)^{\theta}
 \]
-locally uniformly, with $V_\beta\le V_\beta(0)$ bounded. By \cref{lem:upmass}, $\sigma_\beta(I_R(0))\le CR^a$ for all $R$, uniformly in $\beta$. So the contribution of $|y|>R$ to the integral in $a_\beta$ is $O(R^{a-1})$ uniformly, and $a_\beta$\nt{abeta} converges locally uniformly to the function $a_0$\nt{a0} built from $\sigma_0$. Consequently, for every $f\in C_c(\R)$ the quadratic form of the operator \eqref{eq:scaled} at $f$ converges to that of $K_0=(q-1)a_0\F V_0\F^{-1}a_0$\nt{K0}. Therefore $\liminf\|K_{2\pi s/\beta}\|\ge\|K_0\|$.
+locally uniformly, with $V_\beta\le V_\beta(0)$ bounded. By \cref{lem:upmass}, $\sigma_\beta(I_R(0))\le CR^a$ for all $R$, uniformly in $\beta$. So the contribution of $|y|>R$ to the integral in $a_\beta$ is $O(R^{a-1})$ uniformly, and $a_\beta$ converges locally uniformly to the function $a_0$ built from $\sigma_0$. Consequently, for every $f\in C_c(\R)$ the quadratic form of the operator \eqref{eq:scaled} at $f$ converges to that of $K_0=(q-1)a_0\F V_0\F^{-1}a_0$. Therefore $\liminf\|K_{2\pi s/\beta}\|\ge\|K_0\|$.
 
+\phantomsection\label{nt:a0}%
 It remains to compute $\|K_0\|$. The measure $\frac12(\sigma_0(dy)+\sigma_0(-dy))$ has cosine transform
 \[
 \Phi_0(\tau)=2\Re c(0+i\tau)=2b\cos(\pi a/2)\Bigl(\frac{\pi}{\sinh\pi|\tau|}\Bigr)^{a},
 \]
-the conformal retarded function of \cite{MS}\nt{Phi0}. The substitution $w=e^{-2\pi\tau}$ turns $\int_0^\infty e^{i(x+i\pi s)\tau}\Phi_0(\tau)\,d\tau$ into a beta integral, and gives
+the conformal retarded function of \cite{MS}. Putting $w=e^{-2\pi\tau}$ turns $\int_0^\infty e^{i(x+i\pi s)\tau}\Phi_0(\tau)\,d\tau$ into a beta integral and gives
 \[
 a_0(x)=C_1\,\Bigl|\frac{\Gamma(p)}{\Gamma(p+1-a)}\Bigr|,\qquad p=\frac{a+s}{2}-\frac{ix}{2\pi},\qquad C_1=\frac{b}{\pi}\cos(\pi a/2)\,(2\pi)^a\,\Gamma(1-a).
 \]
-We also use, for $\varkappa>0$\nt{pC},
+We also use, for $\varkappa>0$,
 \[
 \int_\R e^{ix\tau}(\cosh\pi\tau)^{-\varkappa}\,d\tau=\frac{2^{\varkappa-1}}{\pi\,\Gamma(\varkappa)}\Bigl|\Gamma\Bigl(\frac\varkappa2+\frac{ix}{2\pi}\Bigr)\Bigr|^2 .
 \]
-Take $f(\tau)=(\cosh\pi\tau)^{-(a+s)}$ and $\varphi=a_0\,\F(V_0f)$, which is a positive function\nt{phi}. Since $V_0f$ is a multiple of $(\cosh\pi\tau)^{-(2-a+s)}$, the last display shows that $\F(V_0f)$ is a multiple of $|\Gamma(p+1-a)|^2$ and $\F f$ a multiple of $|\Gamma(p)|^2$. Hence $a_0^2\,\F(V_0f)$ is a multiple of $\F f$. Collecting the constants and using $4b^q\cos^2(\pi a/2)=(1-a)/\bigl(\Gamma(a)\Gamma(1-a)\bigr)$ gives
+Take $f(\tau)=(\cosh\pi\tau)^{-(a+s)}$ and $\varphi=a_0\,\F(V_0f)$, which is a positive function. Since $V_0f$ is a multiple of $(\cosh\pi\tau)^{-(2-a+s)}$, the last display shows that $\F(V_0f)$ is a multiple of $|\Gamma(p+1-a)|^2$ and $\F f$ a multiple of $|\Gamma(p)|^2$. Hence $a_0^2\,\F(V_0f)$ is a multiple of $\F f$. Collecting the constants and using $4b^q\cos^2(\pi a/2)=(1-a)/\bigl(\Gamma(a)\Gamma(1-a)\bigr)$ gives
 \[
 (q-1)\,a_0^2\,\F(V_0f)=k(s)\,\F f .
 \]
@@ -429,11 +473,12 @@ For (3), $k$ is strictly decreasing and $k(1)=1$. For $s<1$ we get $\|K_{2\pi s/
 \section{An explicit constant}\label{sec:const}
 
 \begin{proof}[Proof of \cref{thm:const}]
-Let $\xi_\beta=\sigma_\beta^{*(q-2)}$\nt{xib}, which is the image of $\xi$ under $x\mapsto\beta x$ multiplied by $\beta^\theta$. Then
+\phantomsection\label{nt:xib}%
+Let $\xi_\beta=\sigma_\beta^{*(q-2)}$, which is the image of $\xi$ under $x\mapsto\beta x$ multiplied by $\beta^\theta$. Then
 \[
 \int e^{-ux}\xi_\beta(dx)=\bigl(2Y(u)\bigr)^{q-2}\ \to\ Z_0\,(\sin\pi u)^{-\theta},\qquad Z_0=(2b\pi^a)^{q-2},
 \]
-for $0<u<1$\nt{Z0}, while $\int e^{-ux}\nu_\theta(x)\,dx=(\sin\pi u)^{-\theta}$ by the Fourier formula above. Hence $\xi_\beta\to Z_0\nu_\theta(x)\,dx$ vaguely. In the same way $\beta^\theta Z=(2Y(\frac12))^{q-2}\to Z_0$. Moreover
+for $0<u<1$, while $\int e^{-ux}\nu_\theta(x)\,dx=(\sin\pi u)^{-\theta}$ by the Fourier formula above. Hence $\xi_\beta\to Z_0\nu_\theta(x)\,dx$ vaguely. In the same way $\beta^\theta Z=(2Y(\frac12))^{q-2}\to Z_0$. Moreover
 \[
 \beta^\theta M(\pi s/\beta)=\inf_{t\in\R}\,(1+t^2)\int\frac{\xi_\beta(dx)}{1+(t-x/\pi s)^2}.
 \]
@@ -443,13 +488,14 @@ The argument of \cref{lem:A} shows that $N_q$ is nondecreasing. Let $s$ satisfy 
 \[
 \|K_\lambda\|\le\frac{(q-1)Z}{M(\pi s/\beta)}=\frac{(q-1)\,\beta^\theta Z}{\beta^\theta M(\pi s/\beta)},
 \]
-and the upper limit of the right side is at most $(q-1)/N_q(s)<1$. So $\lambda_L(\beta)\le 2\pi s/\beta$ for large $\beta$. This gives the bound by $s^*_q$, where $N_q$\nt{Nq} and $\nu_\theta$\nt{nuth} are as in \eqref{eq:nu}.
+and the upper limit of the right side is at most $(q-1)/N_q(s)<1$. So $\lambda_L(\beta)\le 2\pi s/\beta$ for large $\beta$. This gives the bound by $s^*_q$, where $N_q$ and $\nu_\theta$ are as in \eqref{eq:nu}.
 
-Now let $q=4$, so that $\theta=1$ and $\nu_1(x)=1/\pi(1+e^{-x})$. Writing $1/(1+e^{-x})=\frac12+\frac12\tanh(x/2)$ and computing the Poisson integral of $\tanh$ by means of the digamma function $\psi$\nt{psi} gives
+\phantomsection\label{nt:psi}%
+Now let $q=4$, so that $\theta=1$ and $\nu_1(x)=1/\pi(1+e^{-x})$. Writing $1/(1+e^{-x})=\frac12+\frac12\tanh(x/2)$ and computing the Poisson integral of $\tanh$ by means of the digamma function $\psi$ gives
 \[
 N_4(s)=\inf_{\tau\in\R}f_s(\tau),\qquad f_s(\tau)=s\Bigl(1+\frac{4\tau^2}{s^2}\Bigr)\Bigl(\frac\pi2+\Im\psi\Bigl(\frac{1+s}{2}+i\tau\Bigr)\Bigr).
 \]
-\nt{fs}Let $s=2.14$ and $x_0=(1+s)/2=1.57$\nt{x0}. For $\tau\ge0$ we have $f_s(\tau)\ge s\pi/2>3$. For $\tau=-y<0$ we have $f_s(\tau)=s(1+4y^2/s^2)(\pi/2-I(y))$, where $I(y)=\sum_{n\ge0}y/((x_0+n)^2+y^2)$\nt{Iy}. Comparing the sum with an integral, $I(y)\le\pi/2-\arctan((x_0-1)/y)$, and with $\arctan z\ge z-z^3/3$ this gives $f_s>3$ for $y\ge5$. The remaining interval $[0,5]$ is divided into $339$ pieces $[y_1,y_2]$. On each piece the first $400$ terms of $I(y)$ are bounded by $y_2/((x_0+n)^2+y_1^2)$, the sum of the others by $\arctan(y_2/(x_0+399.5))$, using convexity, and the factor before the bracket by its value at $y_1$. The resulting lower bound exceeds $3$ on every piece. This is checked in exact rational arithmetic, with $\pi$ replaced by a smaller rational number, the terms of the sum rounded up, and $\arctan z$ replaced by $z$ where an upper bound is needed; the smallest of the $339$ bounds exceeds $3.000001$. Hence $N_4(2.14)>3$, and $s_4^*\le2.14$.
+Let $s=2.14$ and $x_0=(1+s)/2=1.57$. For $\tau\ge0$ we have $f_s(\tau)\ge s\pi/2>3$. For $\tau=-y<0$ we have $f_s(\tau)=s(1+4y^2/s^2)(\pi/2-I(y))$, where $I(y)=\sum_{n\ge0}y/((x_0+n)^2+y^2)$. Comparing the sum with an integral, $I(y)\le\pi/2-\arctan((x_0-1)/y)$, and with $\arctan z\ge z-z^3/3$ this gives $f_s>3$ for $y\ge5$. The remaining interval $[0,5]$ is divided into $339$ pieces $[y_1,y_2]$. On each piece the first $400$ terms of $I(y)$ are bounded by $y_2/((x_0+n)^2+y_1^2)$, the sum of the others by $\arctan(y_2/(x_0+399.5))$, using convexity, and the factor before the bracket by its value at $y_1$. The resulting lower bound exceeds $3$ on every piece. This is checked in exact rational arithmetic, with $\pi$ replaced by a smaller rational number, the terms of the sum rounded up, and $\arctan z$ replaced by $z$ where an upper bound is needed; the smallest of the $339$ bounds exceeds $3.000001$. Hence $N_4(2.14)>3$, and $s_4^*\le2.14$.
 \end{proof}
 
 \Cref{fig:norms,fig:threshold} show the two sides of the estimate for $q=4$.
@@ -501,8 +547,9 @@ The programs, the source files and the compiled paper are at
 \url{https://yspennstate.github.io/math-brain/}.
 
 \section*{Acknowledgments}
-The author acknowledges the Math Brain~\cite{MathBrain,MathBrainPaper} and Brain Framework~\cite{BrainFramework}
-research infrastructure used during this study.
+This paper is part of a research project in which many AI agents, Claude (Anthropic) and OpenAI Codex, are connected to
+\href{https://github.com/yspennstate/math-brain-public}{Math Brain}~\cite{MathBrain,MathBrainPaper} and work inside the
+\href{https://github.com/yspennstate/brain-framework-public}{Brain Framework}~\cite{BrainFramework}.
 
 \section*{Funding}
 The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation programme (grant agreement No.~101041711), by the Simons Foundation as part of the
@@ -514,12 +561,14 @@ The author holds equity in Convex Nexus Capital and has a management role at Con
 
 \clearpage
 \section*{Declaration of generative AI and AI-assisted technologies}
-\nt{ai}This paper is part of a broader research project on AI proving problems. Claude agents (Claude Sonnet 5.6, Anthropic) found the statements and proofs, wrote and ran the programs, produced the figures and prepared the manuscript. The inequality $N_4(2.14)>3$ used in Theorem~\ref{thm:const} is computed in exact rational arithmetic; the other numerical values are computed in floating point and are not part of any proof. No proof assistant was used, and no independent check by a person is claimed. The author directed the work. The author takes full responsibility for the mathematical claims, citations and any remaining errors.
+This paper is part of a broader research project on AI proving problems. Claude agents (Claude Sonnet 5.6, Anthropic) found the statements and proofs, wrote and ran the programs, produced the figures and prepared the manuscript. The inequality $N_4(2.14)>3$ used in Theorem~\ref{thm:const} is computed in exact rational arithmetic; the other numerical values are computed in floating point and are not part of any proof. No proof assistant was used, and no independent check by a person is claimed. The author directed the work. The author takes full responsibility for the mathematical claims, citations and any remaining errors.
 
 The problem rests on work of Sachdev and Ye, Kitaev, Maldacena, Shenker and Stanford. The ladder operator and its conformal eigenvalues are those of Maldacena and Stanford. The zero-temperature solution, its long-time behaviour and the trial pair used for the conformal limit are due to Li, Tan and Yao.
 
 \clearpage
 \begin{thebibliography}{99}
+
+\bibitem{AD} A. Avdoshkin and A. Dymarsky, \emph{Euclidean operator growth and quantum chaos}, Phys. Rev. Research \textbf{2} (2020), 043234; arXiv:1911.09672.
 
 \bibitem{BKM} A. Basu, P. K. Kothari and S. Midha, \emph{Sharp bounds on ground state energy of the SYK model}, arXiv:2607.27185.
 
@@ -527,9 +576,13 @@ The problem rests on work of Sachdev and Ye, Kitaev, Maldacena, Shenker and Stan
 
 \bibitem{Garnett} J. B. Garnett, \emph{Bounded analytic functions}, revised first edition, Graduate Texts in Mathematics \textbf{236}, Springer, New York, 2007.
 
+\bibitem{GK} Y. Gu and A. Kitaev, \emph{On the relation between the magnitude and exponent of OTOCs}, J. High Energy Phys. \textbf{2019} (2019), no.~2, 075; arXiv:1812.00120.
+
 \bibitem{He} Y. He, \emph{Free energy and spectral edge of the SYK model}, arXiv:2607.18998v4, 2026.
 
 \bibitem{Kitaev} A. Kitaev, \emph{A simple model of quantum holography}, talks at the Kavli Institute for Theoretical Physics, 2015 (cited as reported in \cite{MS}).
+
+\bibitem{KS} A. Kitaev and S. J. Suh, \emph{The soft mode in the Sachdev--Ye--Kitaev model and its gravity dual}, J. High Energy Phys. \textbf{2018} (2018), no.~5, 183; arXiv:1711.08467.
 
 \bibitem{LTY} J. Li, H. Tan and D. Yao, \emph{The spectral edge and low-temperature pressure of the even-$q$ Sachdev--Ye--Kitaev model}, preprint, 2026, \href{https://doi.org/10.5281/zenodo.25228710}{doi:10.5281/zenodo.25228710}.
 
@@ -538,6 +591,8 @@ The problem rests on work of Sachdev and Ye, Kitaev, Maldacena, Shenker and Stan
 \bibitem{MS} J. Maldacena and D. Stanford, \emph{Remarks on the Sachdev--Ye--Kitaev model}, Phys. Rev. D \textbf{94} (2016), 106002; arXiv:1604.07818.
 
 \bibitem{MSS} J. Maldacena, S. H. Shenker and D. Stanford, \emph{A bound on chaos}, J. High Energy Phys. \textbf{2016} (2016), no.~8, 106; arXiv:1503.01409.
+
+\bibitem{PCASA} D. E. Parker, X. Cao, A. Avdoshkin, T. Scaffidi and E. Altman, \emph{A universal operator growth hypothesis}, Phys. Rev. X \textbf{9} (2019), 041017; arXiv:1812.08657.
 
 \bibitem{PR} J. Polchinski and V. Rosenhaus, \emph{The spectrum in the Sachdev--Ye--Kitaev model}, J. High Energy Phys. \textbf{2016} (2016), no.~4, 001; arXiv:1601.06768.
 
@@ -551,5 +606,128 @@ The problem rests on work of Sachdev and Ye, Kitaev, Maldacena, Shenker and Stan
 
 \end{thebibliography}
 
-\input{notation.tex}
+\clearpage
+\section*{Table of notation}
+{\small\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.19\textwidth}>{\raggedright\arraybackslash}p{0.56\textwidth}>{\raggedright\arraybackslash}p{0.09\textwidth}>{\raggedright\arraybackslash}p{0.10\textwidth}@{}}
+\hline Symbol & Meaning & Section & Definition\\ \hline\endfirsthead
+\hline Symbol & Meaning & Section & Definition\\ \hline\endhead
+\hline\endfoot
+\multicolumn{4}{@{}l}{\emph{The model}}\\ \hline
+$q$ & even number of fermions in each interaction term, $q\ge4$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$m$ & the odd number $q-1$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$a$ & the exponent $2/q$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:intro-mu]{\mbox{p.~\pageref*{nt:intro-mu}}}\\
+$N$ & number of Majorana operators & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$\chi_i$ & Majorana operators & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$H$, $J_{j_1\dots j_q}$ & Hamiltonian and its Gaussian couplings & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$\beta$ & inverse temperature & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$\mathbb E$, $\operatorname{tr}$, $\langle\cdot\rangle_\beta$ & expectation over the couplings, trace, and annealed thermal average & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$G$ & large-$N$ Euclidean two-point function & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$\mu_\beta$ & spectral probability measure of $G$ at inverse temperature $\beta$, written $\mu$ when $\beta$ is fixed & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:intro-mu]{\mbox{p.~\pageref*{nt:intro-mu}}}\\
+$\rho$ & symmetrised measure $\tfrac12(\mu(dx)+\mu(-dx))$, written $\rho_\beta$ when $\mu=\mu_\beta$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:real-rho]{\mbox{p.~\pageref*{nt:real-rho}}}\\
+$\nu$ & the $m$-fold convolution $\mu^{*m}$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:res-eta]{\mbox{p.~\pageref*{nt:res-eta}}}\\
+$R_\eta(v)$ & the integral of $v/(v^2+x^2)$ against $\eta$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:res-eta]{\mbox{p.~\pageref*{nt:res-eta}}}\\
+$S(v)$ & $2^{2-q}R_\nu(v)$, the self-energy at $iv$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:res-eta]{\mbox{p.~\pageref*{nt:res-eta}}}\\
+$\Sigma$ & large-$N$ self-energy, $\Sigma(\tau)=G(\tau)^{q-1}$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:res-eta]{\mbox{p.~\pageref*{nt:res-eta}}}\\
+$v_n$ & Matsubara frequencies $(2n+1)\pi/\beta$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:v]{\mbox{p.~\pageref*{nt:v}}}\\
+$I_r(x)$ & the window $[x-r,x+r]$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:intro-mu]{\mbox{p.~\pageref*{nt:intro-mu}}}\\
+\hline \multicolumn{4}{@{}l}{\emph{Real time and the ladder}}\\ \hline
+$\Phi(t)$ & average anticommutator, the cosine transform of $\rho$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:real-rho]{\mbox{p.~\pageref*{nt:real-rho}}}\\
+$G^R(z)$ & retarded function, the resolvent of $\rho$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:real-rho]{\mbox{p.~\pageref*{nt:real-rho}}}\\
+$z$ & complex frequency in the upper half plane & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:real-rho]{\mbox{p.~\pageref*{nt:real-rho}}}\\
+$\Sigma^R(z)$ & retarded self-energy & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:real-rho]{\mbox{p.~\pageref*{nt:real-rho}}}\\
+$\rho_\Sigma$ & spectral measure of $\Sigma^R$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:real-rho]{\mbox{p.~\pageref*{nt:real-rho}}}\\
+$G_{\mathrm r}(t)$ & the product $1_{t>0}\Phi(t)$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:Gr]{\mbox{p.~\pageref*{nt:Gr}}}\\
+$G_{\mathrm{lr}}(t)$ & two-point function $G(\beta/2+it)$ across the thermal circle & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:real-rho]{\mbox{p.~\pageref*{nt:real-rho}}}\\
+$K(t_1,t_2;t_3,t_4)$, $t_{ij}$ & retarded ladder kernel, and $t_i-t_j$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:Gr]{\mbox{p.~\pageref*{nt:Gr}}}\\
+$V(t)$ & the potential $G_{\mathrm{lr}}(t)^{q-2}$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:real-rho]{\mbox{p.~\pageref*{nt:real-rho}}}\\
+$\F$ & unitary Fourier transform on $L^2(\mathbb R)$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:fourier]{\mbox{p.~\pageref*{nt:fourier}}}\\
+$\T$ & the operator $\mathcal F V\mathcal F^{-1}$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:ladder-op]{\mbox{p.~\pageref*{nt:ladder-op}}}\\
+$A_\lambda(\omega)$ & the modulus $|G^R(\omega+i\lambda/2)|$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:ladder-op]{\mbox{p.~\pageref*{nt:ladder-op}}}\\
+$K_\lambda$ & symmetrised ladder operator $(q-1)A_\lambda\mathcal TA_\lambda$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:ladder-op]{\mbox{p.~\pageref*{nt:ladder-op}}}\\
+$\lambda_L(\beta)$ & chaos exponent: the largest $\lambda$ with $\|K_\lambda\|\ge1$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:intro-mu]{\mbox{p.~\pageref*{nt:intro-mu}}}\\
+$D$ & multiplier of the ladder at a complex exponent $\lambda=2y+2i\kappa$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:D]{\mbox{p.~\pageref*{nt:D}}}\\
+$F$, $f$ & eigenfunction $F=e^{\lambda(t_1+t_2)/2}f(t_{12})$ of the kernel $K$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:Gr]{\mbox{p.~\pageref*{nt:Gr}}}\\
+$\mathcal M$, $\hat\phi$ & Fourier multiplier $\hat\phi(\omega)\hat\phi(-\omega)$ built from $\Phi$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:Gr]{\mbox{p.~\pageref*{nt:Gr}}}\\
+$B$, $\mathrm{spr}$ & ladder at a complex exponent, and spectral radius & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:spr]{\mbox{p.~\pageref*{nt:spr}}}\\
+$U$ & the unitary part of $D=U|D|$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:spr]{\mbox{p.~\pageref*{nt:spr}}}\\
+$h$ & the function $\mathcal T^{1/2}f$ in the Cauchy--Schwarz step & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:spr]{\mbox{p.~\pageref*{nt:spr}}}\\
+$A_\pm(\omega)$ & the shifted multipliers $A_{2y}(\omega\pm\kappa)$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:spr]{\mbox{p.~\pageref*{nt:spr}}}\\
+\hline \multicolumn{4}{@{}l}{\emph{Regularity and upper bounds}}\\ \hline
+$h_0$ & the height $\pi/2\beta$ & \hyperref[sec:half]{\mbox{\S\ref*{sec:half}}} & \hyperref[nt:h0]{\mbox{p.~\pageref*{nt:h0}}}\\
+$\xi$ & the $(q-2)$-fold convolution $\mu^{*(q-2)}$ & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:xi]{\mbox{p.~\pageref*{nt:xi}}}\\
+$P_y$ & Poisson kernel of height $y$ & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:xi]{\mbox{p.~\pageref*{nt:xi}}}\\
+$M(y)$ & smallest ratio of $P_y*\xi$ to $P_y$ & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:M]{\mbox{p.~\pageref*{nt:M}}}\\
+$p$, $\varsigma$ & $-\Im G^R(z)$ and $-\Im\Sigma^R(z)$ & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:vs]{\mbox{p.~\pageref*{nt:vs}}}\\
+$p$ & the mass $\mu(I_r(0))$ & \hyperref[sec:half]{\mbox{\S\ref*{sec:half}}} & \hyperref[nt:pmass]{\mbox{p.~\pageref*{nt:pmass}}}\\
+$\Lambda(r)$ & the integral of $e^{-x/r}$ against $\mu$ & \hyperref[sec:half]{\mbox{\S\ref*{sec:half}}} & \hyperref[nt:Lam]{\mbox{p.~\pageref*{nt:Lam}}}\\
+$L$ & constant in the lower bound for the mass near zero energy & \hyperref[sec:half]{\mbox{\S\ref*{sec:half}}} & \hyperref[nt:const-c1]{\mbox{p.~\pageref*{nt:const-c1}}}\\
+$c_0$ & $2L(q-2)$, the narrowest window covered is $c_0/\beta$ & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:c0]{\mbox{p.~\pageref*{nt:c0}}}\\
+$I_1(x)$ & the window $I_r(x)$ with radius one & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:I-one]{\mbox{p.~\pageref*{nt:I-one}}}\\
+$\rho_*$ & a weak limit of $\rho_\beta$ as $\beta\to\infty$ & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:rhostar]{\mbox{p.~\pageref*{nt:rhostar}}}\\
+$Q(u)$ & the kernel $T/(1+T^2u^2)$, $T$ a time & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:Q]{\mbox{p.~\pageref*{nt:Q}}}\\
+$Z$ & the number $(2G(\beta/2))^{q-2}$ & \hyperref[sec:upper]{\mbox{\S\ref*{sec:upper}}} & \hyperref[nt:Z]{\mbox{p.~\pageref*{nt:Z}}}\\
+$\theta$ & the exponent $2-4/q$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:theta0]{\mbox{p.~\pageref*{nt:theta0}}}\\
+\hline \multicolumn{4}{@{}l}{\emph{The conformal limit}}\\ \hline
+$b$, $c(u)$ & constant and profile of the conformal two-point function & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:conf-bc]{\mbox{p.~\pageref*{nt:conf-bc}}}\\
+$k(s)$ & conformal eigenvalue of the ladder at $\lambda=2\pi s/\beta$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:conf-53]{\mbox{p.~\pageref*{nt:conf-53}}}\\
+$\rho_0$ & zero-temperature spectral measure on $[0,\infty)$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:rho0]{\mbox{p.~\pageref*{nt:rho0}}}\\
+$S_0(v)$ & zero-temperature self-energy & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:rho0]{\mbox{p.~\pageref*{nt:rho0}}}\\
+$g(t)$ & zero-temperature two-point function & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:rho0]{\mbox{p.~\pageref*{nt:rho0}}}\\
+$\omega_n$ & the numbers $(2n+1)\pi$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:om]{\mbox{p.~\pageref*{nt:om}}}\\
+$f_n$ & sine coefficient of a function $f$ on $(0,1)$ at frequency $\omega_n$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:om]{\mbox{p.~\pageref*{nt:om}}}\\
+$\delta$ & the small parameter $\beta^{-a}$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:delta-Y]{\mbox{p.~\pageref*{nt:delta-Y}}}\\
+$Y(u)$ & rescaled two-point function $\beta^aG(\beta u)$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:delta-Y]{\mbox{p.~\pageref*{nt:delta-Y}}}\\
+$h$, $\ell$, $k_1$, $k_m$ & $\beta^ag(\beta u)$, $bu^{-a}$, and the differences $h-\ell$, $h^m-\ell^m$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:hl]{\mbox{p.~\pageref*{nt:hl}}}\\
+$\Pe$ & symmetrisation of a function on $(0,\infty)$ into one on $(0,1)$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:sym-P]{\mbox{p.~\pageref*{nt:sym-P}}}\\
+$X$, $\widetilde\Sigma$ & approximate two-point function and self-energy & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:approx-X]{\mbox{p.~\pageref*{nt:approx-X}}}\\
+$c_n$, $(c^m)_n$ & sine coefficients of $c$ and $c^m$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:sine-c]{\mbox{p.~\pageref*{nt:sine-c}}}\\
+$r_n$, $d_0$ & coefficients $d_0\omega_n^{a-1}$ of $bu^{-a}$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:d0]{\mbox{p.~\pageref*{nt:d0}}}\\
+$\gamma_n$ & ratio $c_n/r_n$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:d0]{\mbox{p.~\pageref*{nt:d0}}}\\
+$\alpha_n$ & ratio of the zero-temperature coefficient to $r_n$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:alpha]{\mbox{p.~\pageref*{nt:alpha}}}\\
+$\beta_1$ & the threshold in the lemma on the trial function & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:alpha]{\mbox{p.~\pageref*{nt:alpha}}}\\
+$x_n$ & the product $X_n(\delta\omega_n+\widetilde\Sigma_n)$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:alpha]{\mbox{p.~\pageref*{nt:alpha}}}\\
+$E$ & defect $X^m-\widetilde\Sigma$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:E]{\mbox{p.~\pageref*{nt:E}}}\\
+$c_*$, $e_1$ & the differences $c-\ell$ and $\mathcal Pk_1-k_1$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:cstar]{\mbox{p.~\pageref*{nt:cstar}}}\\
+$e_2$ & the difference $\mathcal Pk_m-k_m$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:cstar]{\mbox{p.~\pageref*{nt:cstar}}}\\
+$d$ & the difference $X-Y$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:eps]{\mbox{p.~\pageref*{nt:eps}}}\\
+$\varepsilon_n$ & residual of the equation at $X$ & \hyperref[sec:conf]{\mbox{\S\ref*{sec:conf}}} & \hyperref[nt:eps]{\mbox{p.~\pageref*{nt:eps}}}\\
+\hline \multicolumn{4}{@{}l}{\emph{The limiting ladder and the explicit constant}}\\ \hline
+$\sigma_\beta$ & rescaled spectral measure & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:sig]{\mbox{p.~\pageref*{nt:sig}}}\\
+$\sigma_0$ & its limit, with Laplace transform $2c(u)$ & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:sig]{\mbox{p.~\pageref*{nt:sig}}}\\
+$V_\beta$, $V_0$ & rescaled rung function and its limit & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:Vbeta]{\mbox{p.~\pageref*{nt:Vbeta}}}\\
+$a_\beta(x)$ & rescaled modulus of the retarded function & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:scaled]{\mbox{p.~\pageref*{nt:scaled}}}\\
+$a_0(x)$ & limit of $a_\beta$ & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:a0]{\mbox{p.~\pageref*{nt:a0}}}\\
+$K_0$ & limiting ladder operator & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:Vbeta]{\mbox{p.~\pageref*{nt:Vbeta}}}\\
+$\Phi_0$ & conformal retarded function & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:a0]{\mbox{p.~\pageref*{nt:a0}}}\\
+$R$ & a truncation radius & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:Vbeta]{\mbox{p.~\pageref*{nt:Vbeta}}}\\
+$p$, $C_1$, $\varkappa$ & argument and constant in the formula for $a_0$, and an exponent & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:a0]{\mbox{p.~\pageref*{nt:a0}}}\\
+$f$, $\varphi$ & the function $(\cosh\pi\tau)^{-(a+s)}$ and the eigenfunction of $K_0$ & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:a0]{\mbox{p.~\pageref*{nt:a0}}}\\
+$\nu_\theta(x)$ & measure with Laplace transform $(\sin\pi u)^{-\theta}$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:theta0]{\mbox{p.~\pageref*{nt:theta0}}}\\
+$N_q(s)$ & limit of $\beta^\theta M(\pi s/\beta)$ up to the constant $Z_0$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:nu0]{\mbox{p.~\pageref*{nt:nu0}}}\\
+$s^*_q$ & the value of $s$ where $N_q$ passes $q-1$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:nu0]{\mbox{p.~\pageref*{nt:nu0}}}\\
+$\xi_\beta$ & rescaled measure $\xi$ & \hyperref[sec:const]{\mbox{\S\ref*{sec:const}}} & \hyperref[nt:xib]{\mbox{p.~\pageref*{nt:xib}}}\\
+$Z_0$ & the constant $(2b\pi^a)^{q-2}$ & \hyperref[sec:const]{\mbox{\S\ref*{sec:const}}} & \hyperref[nt:xib]{\mbox{p.~\pageref*{nt:xib}}}\\
+$\psi$ & digamma function & \hyperref[sec:const]{\mbox{\S\ref*{sec:const}}} & \hyperref[nt:psi]{\mbox{p.~\pageref*{nt:psi}}}\\
+$x_0$ & the number $(1+s)/2$ at $s=2.14$ & \hyperref[sec:const]{\mbox{\S\ref*{sec:const}}} & \hyperref[nt:psi]{\mbox{p.~\pageref*{nt:psi}}}\\
+\hline \multicolumn{4}{@{}l}{\emph{Variables and constants}}\\ \hline
+$r$ & half-width of a window & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:intro-mu]{\mbox{p.~\pageref*{nt:intro-mu}}}\\
+$C$, $c$ & positive constants depending only on $q$, which may change from line to line & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$C_q$, $\beta_q$ & positive constants depending only on $q$ in the low-temperature bound & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:const-q]{\mbox{p.~\pageref*{nt:const-q}}}\\
+$c_1$ & positive constant in the lower bound for the mass near $0$ & \hyperref[sec:half]{\mbox{\S\ref*{sec:half}}} & \hyperref[nt:const-c1]{\mbox{p.~\pageref*{nt:const-c1}}}\\
+$C'$, $c_2$ & positive constants in the two-sided estimates of the resolvent & \hyperref[sec:half]{\mbox{\S\ref*{sec:half}}} & \hyperref[nt:const-c2]{\mbox{p.~\pageref*{nt:const-c2}}}\\
+$s$ & the exponent in conformal units, $\lambda\beta/2\pi$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:conf-53]{\mbox{p.~\pageref*{nt:conf-53}}}\\
+$u$ & Euclidean time in units of $\beta$, $0<u<1$ & \hyperref[sec:intro]{\mbox{\S\ref*{sec:intro}}} & \hyperref[nt:conf]{\mbox{p.~\pageref*{nt:conf}}}\\
+$\tau$ & Euclidean time, $0<\tau<\beta$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:q]{\mbox{p.~\pageref*{nt:q}}}\\
+$v$ & imaginary part of the frequency $iv$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:res-eta]{\mbox{p.~\pageref*{nt:res-eta}}}\\
+$t$ & real time & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:real-rho]{\mbox{p.~\pageref*{nt:real-rho}}}\\
+$\omega$ & real frequency & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:Gr]{\mbox{p.~\pageref*{nt:Gr}}}\\
+$\lambda$ & exponent in the ladder & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:Gr]{\mbox{p.~\pageref*{nt:Gr}}}\\
+$y$, $\kappa$ & the parts of a complex exponent, $\lambda=2y+2i\kappa$ & \hyperref[sec:model]{\mbox{\S\ref*{sec:model}}} & \hyperref[nt:D]{\mbox{p.~\pageref*{nt:D}}}\\
+$y$ & height above the real axis & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:xi]{\mbox{p.~\pageref*{nt:xi}}}\\
+$T$ & length of the time interval & \hyperref[sec:window]{\mbox{\S\ref*{sec:window}}} & \hyperref[nt:Q]{\mbox{p.~\pageref*{nt:Q}}}\\
+$x$, $\tau$ & frequency and time in units of $1/\beta$ and $\beta$ & \hyperref[sec:ladder]{\mbox{\S\ref*{sec:ladder}}} & \hyperref[nt:scaled]{\mbox{p.~\pageref*{nt:scaled}}}\\
+$f_s(\tau)$ & the function whose infimum is $N_4(s)$ & \hyperref[sec:const]{\mbox{\S\ref*{sec:const}}} & \hyperref[nt:psi]{\mbox{p.~\pageref*{nt:psi}}}\\
+$I(y)$ & the series $\sum_{n\ge0}y/((x_0+n)^2+y^2)$ & \hyperref[sec:const]{\mbox{\S\ref*{sec:const}}} & \hyperref[nt:psi]{\mbox{p.~\pageref*{nt:psi}}}\\
+\end{longtable}}
 \end{document}
