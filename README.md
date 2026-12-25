@@ -8,4 +8,4 @@ The chaos exponent λ_L of the large-N Sachdev–Ye–Kitaev model is read from 
 
 Paper: [syk-chaos-exponent-bounds.pdf](syk-chaos-exponent-bounds.pdf)
 
-DOI: [10.5281/zenodo.25610701](https://doi.org/10.5281/zenodo.25610701)
+DOI: [10.5281/zenodo.25635218](https://doi.org/10.5281/zenodo.25635218)
